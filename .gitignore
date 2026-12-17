@@ -1,0 +1,57 @@
+# ---------------------------------------------------------------
+# Player data - contains SteamID64s. Never commit.
+# ---------------------------------------------------------------
+*.sq3
+*.sq3-wal
+*.sq3-shm
+*.sqlite
+*.sqlite3
+*.db
+
+# ---------------------------------------------------------------
+# Server configuration that may hold secrets or personal data
+# ---------------------------------------------------------------
+server.cfg
+rcon*.cfg
+admins.cfg
+admins_simple.ini
+admin_groups.cfg
+databases.cfg
+cfg/sourcemod/plugin_progression.cfg
+!cfg/sourcemod/plugin_progression.cfg.example
+
+# ---------------------------------------------------------------
+# Build output - releases are built by CI from source
+# ---------------------------------------------------------------
+*.smx
+/build/
+/dist/
+*.zip
+
+# ---------------------------------------------------------------
+# Generated catalogs land here when regenerating; copy them into
+# addons/sourcemod/configs/vietnam_progression/ deliberately.
+# ---------------------------------------------------------------
+tools/out/
+
+# ---------------------------------------------------------------
+# Logs and scratch
+# ---------------------------------------------------------------
+*.log
+logs/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---------------------------------------------------------------
+# Editors and OS
+# ---------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

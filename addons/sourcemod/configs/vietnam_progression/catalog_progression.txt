@@ -1,0 +1,4609 @@
+"progression"
+{
+	"US"
+	{
+		"Assault"
+		{
+			"1"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M16A1"
+				"weapons"	"weapon_m16a1"
+			}
+			"2"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M1911A1"
+				"weapons"	"weapon_m1911"
+			}
+			"3"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M7 Bayonet"
+				"weapons"	"weapon_m7_bayonet"
+			}
+			"4"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M26 Frag Grenade"
+				"weapons"	"weapon_m26"
+			}
+			"5"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M18 Smoke"
+				"weapons"	"weapon_m18r"
+			}
+			"6"
+			{
+				"level"		"2"
+				"default"	"0"
+				"display"	"M1903 Springfield"
+				"weapons"	"weapon_m1903"
+			}
+			"7"
+			{
+				"level"		"3"
+				"default"	"0"
+				"display"	"M1928 Thompson"
+				"weapons"	"weapon_m1928"
+			}
+			"8"
+			{
+				"level"		"4"
+				"default"	"0"
+				"display"	"Luger P08"
+				"weapons"	"weapon_luger"
+			}
+			"9"
+			{
+				"level"		"5"
+				"default"	"0"
+				"display"	"M1 Garand"
+				"weapons"	"weapon_m1g"
+			}
+			"10"
+			{
+				"level"		"6"
+				"default"	"0"
+				"display"	"M37 Ithaca Trench Gun"
+				"weapons"	"weapon_m37"
+			}
+			"11"
+			{
+				"level"		"7"
+				"default"	"0"
+				"display"	"M6A1 Gas"
+				"weapons"	"weapon_m6a1"
+			}
+			"12"
+			{
+				"level"		"8"
+				"default"	"0"
+				"display"	"M1918 BAR"
+				"weapons"	"weapon_m1918"
+			}
+			"13"
+			{
+				"level"		"9"
+				"default"	"0"
+				"display"	"M1905 Bayonet"
+				"weapons"	"weapon_m1905_bayonet"
+			}
+			"14"
+			{
+				"level"		"10"
+				"default"	"0"
+				"display"	"M2 Carbine"
+				"weapons"	"weapon_m2c"
+			}
+			"15"
+			{
+				"level"		"11"
+				"default"	"0"
+				"display"	"M2 Carbine SOG"
+				"weapons"	"weapon_m2c_sog"
+			}
+			"16"
+			{
+				"level"		"12"
+				"default"	"0"
+				"display"	"AN-M8 Smoke"
+				"weapons"	"weapon_m18"
+			}
+			"17"
+			{
+				"level"		"13"
+				"default"	"0"
+				"display"	"M14"
+				"weapons"	"weapon_m14"
+			}
+			"18"
+			{
+				"level"		"14"
+				"default"	"0"
+				"display"	"L1A1"
+				"weapons"	"weapon_l1a1"
+			}
+			"19"
+			{
+				"level"		"15"
+				"default"	"0"
+				"display"	"M17 Gas Mask"
+				"weapons"	"weapon_gasmask_us"
+			}
+			"20"
+			{
+				"level"		"16"
+				"default"	"0"
+				"display"	"M601"
+				"weapons"	"weapon_m601"
+			}
+			"21"
+			{
+				"level"		"17"
+				"default"	"0"
+				"display"	"Browning Hi-Power"
+				"weapons"	"weapon_hp"
+			}
+			"22"
+			{
+				"level"		"18"
+				"default"	"0"
+				"display"	"M14E2 SOG"
+				"weapons"	"weapon_m14e2_sog"
+			}
+			"23"
+			{
+				"level"		"19"
+				"default"	"0"
+				"display"	"M16A1 XM148"
+				"weapons"	"weapon_m16_xm148"
+			}
+			"24"
+			{
+				"level"		"20"
+				"default"	"0"
+				"display"	"Mk 2 Frag Grenade"
+				"weapons"	"weapon_mk2"
+			}
+			"25"
+			{
+				"level"		"21"
+				"default"	"0"
+				"display"	"M605B"
+				"weapons"	"weapon_m605"
+			}
+			"26"
+			{
+				"level"		"22"
+				"default"	"0"
+				"display"	"H&R T223"
+				"weapons"	"weapon_t223"
+			}
+			"27"
+			{
+				"level"		"23"
+				"default"	"0"
+				"display"	"M1942 Machete"
+				"weapons"	"weapon_m1942"
+			}
+			"28"
+			{
+				"level"		"24"
+				"default"	"0"
+				"display"	"L1A1 SASR"
+				"weapons"	"weapon_l1a1_sog"
+			}
+			"29"
+			{
+				"level"		"25"
+				"default"	"0"
+				"display"	"QSPR"
+				"weapons"	"weapon_qspr"
+			}
+			"30"
+			{
+				"level"		"26"
+				"default"	"0"
+				"display"	"M14 SOG"
+				"weapons"	"weapon_m14_sog"
+			}
+			"31"
+			{
+				"level"		"27"
+				"default"	"0"
+				"display"	"XM607"
+				"weapons"	"weapon_m607"
+			}
+			"32"
+			{
+				"level"		"28"
+				"default"	"0"
+				"display"	"MK3A2 High Explosive"
+				"weapons"	"weapon_mk3a2"
+			}
+			"33"
+			{
+				"level"		"29"
+				"default"	"0"
+				"display"	"XM607 4x"
+				"weapons"	"weapon_m607s"
+			}
+			"34"
+			{
+				"level"		"30"
+				"default"	"0"
+				"display"	"Stoner 63A Rifle"
+				"weapons"	"weapon_stoner63_r"
+			}
+			"35"
+			{
+				"level"		"31"
+				"default"	"0"
+				"display"	"AMES 1966 Shovel"
+				"weapons"	"weapon_shovel_us"
+			}
+			"36"
+			{
+				"level"		"32"
+				"default"	"0"
+				"display"	"Stoner 63A Carbine"
+				"weapons"	"weapon_stoner63_c"
+			}
+			"37"
+			{
+				"level"		"33"
+				"default"	"0"
+				"display"	"Baby Browning"
+				"weapons"	"weapon_baby_browning"
+			}
+			"38"
+			{
+				"level"		"34"
+				"default"	"0"
+				"display"	"Mk4 Mod 0"
+				"weapons"	"weapon_mk4mod0"
+			}
+			"39"
+			{
+				"level"		"35"
+				"default"	"0"
+				"display"	"XM177 SOG"
+				"weapons"	"weapon_xm177"
+			}
+			"40"
+			{
+				"level"		"36"
+				"default"	"0"
+				"display"	"M17 Rifle Grenade"
+				"weapons"	"weapon_m14_riflegrenade;weapon_m1903_riflegrenade;weapon_m1g_riflegrenade;weapon_m2c_riflegrenade"
+			}
+			"41"
+			{
+				"level"		"37"
+				"default"	"0"
+				"display"	"XM177E2 3x"
+				"weapons"	"weapon_car15s"
+			}
+			"42"
+			{
+				"level"		"38"
+				"default"	"0"
+				"display"	"XM177E2"
+				"weapons"	"weapon_car15"
+			}
+			"43"
+			{
+				"level"		"39"
+				"default"	"0"
+				"display"	"Crowbar"
+				"weapons"	"weapon_crowbar"
+			}
+			"44"
+			{
+				"level"		"40"
+				"default"	"0"
+				"display"	"M16A1 M203"
+				"weapons"	"weapon_m16a1_m203"
+			}
+			"45"
+			{
+				"level"		"41"
+				"default"	"0"
+				"display"	"SW M39"
+				"weapons"	"weapon_mk22"
+			}
+			"46"
+			{
+				"level"		"42"
+				"default"	"0"
+				"display"	"XM177 OEG"
+				"weapons"	"weapon_xm177_oeg"
+			}
+			"47"
+			{
+				"level"		"43"
+				"default"	"0"
+				"display"	"XM177E2 OEG"
+				"weapons"	"weapon_car15_oeg"
+			}
+			"48"
+			{
+				"level"		"44"
+				"default"	"0"
+				"display"	"SW M12"
+				"weapons"	"weapon_swm12"
+			}
+			"49"
+			{
+				"level"		"45"
+				"default"	"0"
+				"display"	"XM607 OEG"
+				"weapons"	"weapon_m607_oeg"
+			}
+			"50"
+			{
+				"level"		"46"
+				"default"	"0"
+				"display"	"Dual M1917"
+				"weapons"	"weapon_dual_m1917"
+			}
+			"51"
+			{
+				"level"		"47"
+				"default"	"0"
+				"display"	"M1897 Trench Gun"
+				"weapons"	"weapon_m1897"
+			}
+			"52"
+			{
+				"level"		"48"
+				"default"	"0"
+				"display"	"M34 Phosphorus Grenade"
+				"weapons"	"weapon_m34"
+			}
+			"53"
+			{
+				"level"		"49"
+				"default"	"0"
+				"display"	"SW M10"
+				"weapons"	"weapon_swm10"
+			}
+			"54"
+			{
+				"level"		"50"
+				"default"	"0"
+				"display"	"M1917"
+				"weapons"	"weapon_m1917"
+			}
+			"55"
+			{
+				"level"		"51"
+				"default"	"0"
+				"display"	"Browning Auto-5"
+				"weapons"	"weapon_auto5"
+			}
+			"56"
+			{
+				"level"		"52"
+				"default"	"0"
+				"display"	"Dual SW M10"
+				"weapons"	"weapon_dual_swm10"
+			}
+			"57"
+			{
+				"level"		"53"
+				"default"	"0"
+				"display"	"Dual M1911A1"
+				"weapons"	"weapon_dual_m1911"
+			}
+			"58"
+			{
+				"level"		"54"
+				"default"	"0"
+				"display"	"Dual Fusil Robust"
+				"weapons"	"weapon_dual_robust"
+			}
+			"59"
+			{
+				"level"		"55"
+				"default"	"0"
+				"display"	"Dual SW M39"
+				"weapons"	"weapon_dual_mk22"
+			}
+			"60"
+			{
+				"level"		"56"
+				"default"	"0"
+				"display"	"Dual SW M12"
+				"weapons"	"weapon_dual_swm12"
+			}
+			"61"
+			{
+				"level"		"57"
+				"default"	"0"
+				"display"	"Gyrojet Carbine"
+				"weapons"	"weapon_gyrojet_carbine"
+			}
+			"62"
+			{
+				"level"		"58"
+				"default"	"0"
+				"display"	"Dual Luger P08"
+				"weapons"	"weapon_dual_luger"
+			}
+			"63"
+			{
+				"level"		"59"
+				"default"	"0"
+				"display"	"Dual Baby Browning"
+				"weapons"	"weapon_dual_baby_browning"
+			}
+			"64"
+			{
+				"level"		"60"
+				"default"	"0"
+				"display"	"Dual Browning Hi-Power"
+				"weapons"	"weapon_dual_hp"
+			}
+			"65"
+			{
+				"level"		"61"
+				"default"	"0"
+				"display"	"Stoner 63A Car. Drum"
+				"weapons"	"weapon_stoner63_c_drum"
+			}
+			"66"
+			{
+				"level"		"62"
+				"default"	"0"
+				"display"	"Walther P38"
+				"weapons"	"weapon_p38"
+			}
+			"67"
+			{
+				"level"		"63"
+				"default"	"0"
+				"display"	"Dual Walther P38"
+				"weapons"	"weapon_dual_p38"
+			}
+			"68"
+			{
+				"level"		"64"
+				"default"	"0"
+				"display"	"Stoner 63A Rifle Drum"
+				"weapons"	"weapon_stoner63_r_drum"
+			}
+			"69"
+			{
+				"level"		"65"
+				"default"	"0"
+				"display"	"Blackhawk"
+				"weapons"	"weapon_blackhawk"
+			}
+			"70"
+			{
+				"level"		"66"
+				"default"	"0"
+				"display"	"Dual Blackhawk"
+				"weapons"	"weapon_dual_blackhawk"
+			}
+			"71"
+			{
+				"level"		"67"
+				"default"	"0"
+				"display"	"Gyrojet Pistol"
+				"weapons"	"weapon_gyrojet_pistol"
+			}
+			"72"
+			{
+				"level"		"68"
+				"default"	"0"
+				"display"	"Remington M7188"
+				"weapons"	"weapon_m7188"
+			}
+			"73"
+			{
+				"level"		"69"
+				"default"	"0"
+				"display"	"Dual QSPR"
+				"weapons"	"weapon_dual_qspr"
+			}
+		}
+		"Medic"
+		{
+			"1"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M1A1 Carbine Para"
+				"weapons"	"weapon_m1c"
+			}
+			"2"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M1911A1"
+				"weapons"	"weapon_m1911"
+			}
+			"3"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M7 Bayonet"
+				"weapons"	"weapon_m7_bayonet"
+			}
+			"4"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M26 Frag Grenade"
+				"weapons"	"weapon_m26"
+			}
+			"5"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M18 Smoke"
+				"weapons"	"weapon_m18r"
+			}
+			"6"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"Medical Kit"
+				"weapons"	"weapon_medicbox_us"
+			}
+			"7"
+			{
+				"level"		"2"
+				"default"	"0"
+				"display"	"M1A1 Thompson"
+				"weapons"	"weapon_m1a1"
+			}
+			"8"
+			{
+				"level"		"3"
+				"default"	"0"
+				"display"	"M55 Reising Para"
+				"weapons"	"weapon_m55r"
+			}
+			"9"
+			{
+				"level"		"4"
+				"default"	"0"
+				"display"	"Baby Browning"
+				"weapons"	"weapon_baby_browning"
+			}
+			"10"
+			{
+				"level"		"5"
+				"default"	"0"
+				"display"	"Sten Gun SOG"
+				"weapons"	"weapon_stenmk2_sog"
+			}
+			"11"
+			{
+				"level"		"6"
+				"default"	"0"
+				"display"	"M17 Rifle Grenade"
+				"weapons"	"weapon_m1c_riflegrenade"
+			}
+			"12"
+			{
+				"level"		"7"
+				"default"	"0"
+				"display"	"M1A1 Thompson SOG"
+				"weapons"	"weapon_m1a1_sog"
+			}
+			"13"
+			{
+				"level"		"8"
+				"default"	"0"
+				"display"	"M60 Reising"
+				"weapons"	"weapon_m60r"
+			}
+			"14"
+			{
+				"level"		"9"
+				"default"	"0"
+				"display"	"M1942 Machete"
+				"weapons"	"weapon_m1942"
+			}
+			"15"
+			{
+				"level"		"10"
+				"default"	"0"
+				"display"	"M1A1 Carbine SOG"
+				"weapons"	"weapon_m1c_sog"
+			}
+			"16"
+			{
+				"level"		"11"
+				"default"	"0"
+				"display"	"M50 Reising"
+				"weapons"	"weapon_m50r"
+			}
+			"17"
+			{
+				"level"		"12"
+				"default"	"0"
+				"display"	"AN-M8 Smoke"
+				"weapons"	"weapon_m18"
+			}
+			"18"
+			{
+				"level"		"13"
+				"default"	"0"
+				"display"	"Sten Gun"
+				"weapons"	"weapon_stenmk2"
+			}
+			"19"
+			{
+				"level"		"14"
+				"default"	"0"
+				"display"	"M17 Gas Mask"
+				"weapons"	"weapon_gasmask_us"
+			}
+			"20"
+			{
+				"level"		"15"
+				"default"	"0"
+				"display"	"M3A1 Grease Gun"
+				"weapons"	"weapon_m3a1"
+			}
+			"21"
+			{
+				"level"		"16"
+				"default"	"0"
+				"display"	"M3A1 Grease Gun SOG"
+				"weapons"	"weapon_m3a1_sog"
+			}
+			"22"
+			{
+				"level"		"17"
+				"default"	"0"
+				"display"	"Luger P08"
+				"weapons"	"weapon_luger"
+			}
+			"23"
+			{
+				"level"		"18"
+				"default"	"0"
+				"display"	"Owen Gun"
+				"weapons"	"weapon_owen_gun"
+			}
+			"24"
+			{
+				"level"		"19"
+				"default"	"0"
+				"display"	"Carl Gustaf M/45"
+				"weapons"	"weapon_m45"
+			}
+			"25"
+			{
+				"level"		"20"
+				"default"	"0"
+				"display"	"MK3A2 High Explosive"
+				"weapons"	"weapon_mk3a2"
+			}
+			"26"
+			{
+				"level"		"21"
+				"default"	"0"
+				"display"	"Madsen M/50"
+				"weapons"	"weapon_m50"
+			}
+			"27"
+			{
+				"level"		"22"
+				"default"	"0"
+				"display"	"AMES 1966 Shovel"
+				"weapons"	"weapon_shovel_us"
+			}
+			"28"
+			{
+				"level"		"23"
+				"default"	"0"
+				"display"	"UZI SOG"
+				"weapons"	"weapon_uzi_sog"
+			}
+			"29"
+			{
+				"level"		"24"
+				"default"	"0"
+				"display"	"Carl Gustaf M/45 SOG"
+				"weapons"	"weapon_m45_sog"
+			}
+			"30"
+			{
+				"level"		"25"
+				"default"	"0"
+				"display"	"Browning Hi-Power"
+				"weapons"	"weapon_hp"
+			}
+			"31"
+			{
+				"level"		"26"
+				"default"	"0"
+				"display"	"UZI"
+				"weapons"	"weapon_uzi"
+			}
+			"32"
+			{
+				"level"		"27"
+				"default"	"0"
+				"display"	"Sterling L2A3"
+				"weapons"	"weapon_sterling"
+			}
+			"33"
+			{
+				"level"		"28"
+				"default"	"0"
+				"display"	"Mk 2 Frag Grenade"
+				"weapons"	"weapon_mk2"
+			}
+			"34"
+			{
+				"level"		"29"
+				"default"	"0"
+				"display"	"Sterling L34A1 SASR"
+				"weapons"	"weapon_sterling_sog"
+			}
+			"35"
+			{
+				"level"		"30"
+				"default"	"0"
+				"display"	"Crowbar"
+				"weapons"	"weapon_crowbar"
+			}
+			"36"
+			{
+				"level"		"31"
+				"default"	"0"
+				"display"	"M12 Beretta"
+				"weapons"	"weapon_m12"
+			}
+			"37"
+			{
+				"level"		"32"
+				"default"	"0"
+				"display"	"F1"
+				"weapons"	"weapon_f1"
+			}
+			"38"
+			{
+				"level"		"33"
+				"default"	"0"
+				"display"	"SW M39"
+				"weapons"	"weapon_mk22"
+			}
+			"39"
+			{
+				"level"		"34"
+				"default"	"0"
+				"display"	"SW M76"
+				"weapons"	"weapon_swm76"
+			}
+			"40"
+			{
+				"level"		"35"
+				"default"	"0"
+				"display"	"MAC-10"
+				"weapons"	"weapon_mac10"
+			}
+			"41"
+			{
+				"level"		"36"
+				"default"	"0"
+				"display"	"QSPR"
+				"weapons"	"weapon_qspr"
+			}
+			"42"
+			{
+				"level"		"37"
+				"default"	"0"
+				"display"	"SW M76 SOG"
+				"weapons"	"weapon_swm76_sog"
+			}
+			"43"
+			{
+				"level"		"38"
+				"default"	"0"
+				"display"	"SW M12"
+				"weapons"	"weapon_swm12"
+			}
+			"44"
+			{
+				"level"		"39"
+				"default"	"0"
+				"display"	"MAC-10 SOG"
+				"weapons"	"weapon_mac10_sog"
+			}
+			"45"
+			{
+				"level"		"40"
+				"default"	"0"
+				"display"	"SW M10"
+				"weapons"	"weapon_swm10"
+			}
+			"46"
+			{
+				"level"		"41"
+				"default"	"0"
+				"display"	"Dual M1917"
+				"weapons"	"weapon_dual_m1917"
+			}
+			"47"
+			{
+				"level"		"42"
+				"default"	"0"
+				"display"	"Dual UZI SOG"
+				"weapons"	"weapon_dual_uzi_sog"
+			}
+			"48"
+			{
+				"level"		"43"
+				"default"	"0"
+				"display"	"Dual SW M10"
+				"weapons"	"weapon_dual_swm10"
+			}
+			"49"
+			{
+				"level"		"44"
+				"default"	"0"
+				"display"	"Dual Luger P08"
+				"weapons"	"weapon_dual_luger"
+			}
+			"50"
+			{
+				"level"		"45"
+				"default"	"0"
+				"display"	"Dual Baby Browning"
+				"weapons"	"weapon_dual_baby_browning"
+			}
+			"51"
+			{
+				"level"		"46"
+				"default"	"0"
+				"display"	"M1917"
+				"weapons"	"weapon_m1917"
+			}
+			"52"
+			{
+				"level"		"47"
+				"default"	"0"
+				"display"	"Dual MAC-10"
+				"weapons"	"weapon_dual_mac10"
+			}
+			"53"
+			{
+				"level"		"48"
+				"default"	"0"
+				"display"	"Dual M1911A1"
+				"weapons"	"weapon_dual_m1911"
+			}
+			"54"
+			{
+				"level"		"49"
+				"default"	"0"
+				"display"	"Walther P38"
+				"weapons"	"weapon_p38"
+			}
+			"55"
+			{
+				"level"		"50"
+				"default"	"0"
+				"display"	"Dual Blackhawk"
+				"weapons"	"weapon_dual_blackhawk"
+			}
+			"56"
+			{
+				"level"		"51"
+				"default"	"0"
+				"display"	"Dual UZI"
+				"weapons"	"weapon_dual_uzi"
+			}
+			"57"
+			{
+				"level"		"52"
+				"default"	"0"
+				"display"	"Dual SW M12"
+				"weapons"	"weapon_dual_swm12"
+			}
+			"58"
+			{
+				"level"		"53"
+				"default"	"0"
+				"display"	"Blackhawk"
+				"weapons"	"weapon_blackhawk"
+			}
+			"59"
+			{
+				"level"		"54"
+				"default"	"0"
+				"display"	"Dual Browning Hi-Power"
+				"weapons"	"weapon_dual_hp"
+			}
+			"60"
+			{
+				"level"		"55"
+				"default"	"0"
+				"display"	"Dual Walther P38"
+				"weapons"	"weapon_dual_p38"
+			}
+			"61"
+			{
+				"level"		"56"
+				"default"	"0"
+				"display"	"Dual MAC-10 SOG"
+				"weapons"	"weapon_dual_mac10_sog"
+			}
+			"62"
+			{
+				"level"		"57"
+				"default"	"0"
+				"display"	"Dual SW M39"
+				"weapons"	"weapon_dual_mk22"
+			}
+			"63"
+			{
+				"level"		"58"
+				"default"	"0"
+				"display"	"Dual QSPR"
+				"weapons"	"weapon_dual_qspr"
+			}
+		}
+		"Engineer"
+		{
+			"1"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M3A1 Grease Gun"
+				"weapons"	"weapon_m3a1"
+			}
+			"2"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M1911A1"
+				"weapons"	"weapon_m1911"
+			}
+			"3"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M7 Bayonet"
+				"weapons"	"weapon_m7_bayonet"
+			}
+			"4"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M18 Smoke"
+				"weapons"	"weapon_m18r"
+			}
+			"5"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M72 LAW"
+				"weapons"	"weapon_m72"
+			}
+			"6"
+			{
+				"level"		"2"
+				"default"	"0"
+				"display"	"M1A1 Thompson SOG"
+				"weapons"	"weapon_m1a1_sog"
+			}
+			"7"
+			{
+				"level"		"3"
+				"default"	"0"
+				"display"	"Sten Gun"
+				"weapons"	"weapon_stenmk2"
+			}
+			"8"
+			{
+				"level"		"4"
+				"default"	"0"
+				"display"	"Browning Hi-Power"
+				"weapons"	"weapon_hp"
+			}
+			"9"
+			{
+				"level"		"5"
+				"default"	"0"
+				"display"	"Owen Gun"
+				"weapons"	"weapon_owen_gun"
+			}
+			"10"
+			{
+				"level"		"6"
+				"default"	"0"
+				"display"	"M1942 Machete"
+				"weapons"	"weapon_m1942"
+			}
+			"11"
+			{
+				"level"		"7"
+				"default"	"0"
+				"display"	"M50 Reising"
+				"weapons"	"weapon_m50r"
+			}
+			"12"
+			{
+				"level"		"8"
+				"default"	"0"
+				"display"	"M55 Reising Para"
+				"weapons"	"weapon_m55r"
+			}
+			"13"
+			{
+				"level"		"9"
+				"default"	"0"
+				"display"	"M16 Mine"
+				"weapons"	"weapon_m16mine"
+			}
+			"14"
+			{
+				"level"		"10"
+				"default"	"0"
+				"display"	"M1A1 Thompson"
+				"weapons"	"weapon_m1a1"
+			}
+			"15"
+			{
+				"level"		"11"
+				"default"	"0"
+				"display"	"M17 Gas Mask"
+				"weapons"	"weapon_gasmask_us"
+			}
+			"16"
+			{
+				"level"		"12"
+				"default"	"0"
+				"display"	"M3A1 Grease Gun SOG"
+				"weapons"	"weapon_m3a1_sog"
+			}
+			"17"
+			{
+				"level"		"13"
+				"default"	"0"
+				"display"	"Sten Gun SOG"
+				"weapons"	"weapon_stenmk2_sog"
+			}
+			"18"
+			{
+				"level"		"14"
+				"default"	"0"
+				"display"	"Baby Browning"
+				"weapons"	"weapon_baby_browning"
+			}
+			"19"
+			{
+				"level"		"15"
+				"default"	"0"
+				"display"	"Carl Gustaf M/45"
+				"weapons"	"weapon_m45"
+			}
+			"20"
+			{
+				"level"		"16"
+				"default"	"0"
+				"display"	"AMES 1966 Shovel"
+				"weapons"	"weapon_shovel_us"
+			}
+			"21"
+			{
+				"level"		"17"
+				"default"	"0"
+				"display"	"UZI"
+				"weapons"	"weapon_uzi"
+			}
+			"22"
+			{
+				"level"		"18"
+				"default"	"0"
+				"display"	"UZI SOG"
+				"weapons"	"weapon_uzi_sog"
+			}
+			"23"
+			{
+				"level"		"19"
+				"default"	"0"
+				"display"	"M9A1 Flamethrower"
+				"weapons"	"weapon_m9a1"
+			}
+			"24"
+			{
+				"level"		"20"
+				"default"	"0"
+				"display"	"Carl Gustaf M/45 SOG"
+				"weapons"	"weapon_m45_sog"
+			}
+			"25"
+			{
+				"level"		"21"
+				"default"	"0"
+				"display"	"Luger P08"
+				"weapons"	"weapon_luger"
+			}
+			"26"
+			{
+				"level"		"22"
+				"default"	"0"
+				"display"	"Remington M870"
+				"weapons"	"weapon_m870"
+			}
+			"27"
+			{
+				"level"		"23"
+				"default"	"0"
+				"display"	"Sterling L2A3"
+				"weapons"	"weapon_sterling"
+			}
+			"28"
+			{
+				"level"		"24"
+				"default"	"0"
+				"display"	"Crowbar"
+				"weapons"	"weapon_crowbar"
+			}
+			"29"
+			{
+				"level"		"25"
+				"default"	"0"
+				"display"	"Madsen M/50"
+				"weapons"	"weapon_m50"
+			}
+			"30"
+			{
+				"level"		"26"
+				"default"	"0"
+				"display"	"M79 Grenade Launcher"
+				"weapons"	"weapon_m79"
+			}
+			"31"
+			{
+				"level"		"27"
+				"default"	"0"
+				"display"	"M12 Beretta"
+				"weapons"	"weapon_m12"
+			}
+			"32"
+			{
+				"level"		"28"
+				"default"	"0"
+				"display"	"F1"
+				"weapons"	"weapon_f1"
+			}
+			"33"
+			{
+				"level"		"29"
+				"default"	"0"
+				"display"	"SW M39"
+				"weapons"	"weapon_mk22"
+			}
+			"34"
+			{
+				"level"		"30"
+				"default"	"0"
+				"display"	"SW M76"
+				"weapons"	"weapon_swm76"
+			}
+			"35"
+			{
+				"level"		"31"
+				"default"	"0"
+				"display"	"M79 SOG"
+				"weapons"	"weapon_m79_sog"
+			}
+			"36"
+			{
+				"level"		"32"
+				"default"	"0"
+				"display"	"SW M76 SOG"
+				"weapons"	"weapon_swm76_sog"
+			}
+			"37"
+			{
+				"level"		"33"
+				"default"	"0"
+				"display"	"Sterling L34A1 SASR"
+				"weapons"	"weapon_sterling_sog"
+			}
+			"38"
+			{
+				"level"		"34"
+				"default"	"0"
+				"display"	"SW M12"
+				"weapons"	"weapon_swm12"
+			}
+			"39"
+			{
+				"level"		"35"
+				"default"	"0"
+				"display"	"MAC-10 SOG"
+				"weapons"	"weapon_mac10_sog"
+			}
+			"40"
+			{
+				"level"		"36"
+				"default"	"0"
+				"display"	"QSPR"
+				"weapons"	"weapon_qspr"
+			}
+			"41"
+			{
+				"level"		"37"
+				"default"	"0"
+				"display"	"MAC-10"
+				"weapons"	"weapon_mac10"
+			}
+			"42"
+			{
+				"level"		"38"
+				"default"	"0"
+				"display"	"Dual SW M10"
+				"weapons"	"weapon_dual_swm10"
+			}
+			"43"
+			{
+				"level"		"39"
+				"default"	"0"
+				"display"	"C4"
+				"weapons"	"weapon_c4"
+			}
+			"44"
+			{
+				"level"		"40"
+				"default"	"0"
+				"display"	"Dual UZI"
+				"weapons"	"weapon_dual_uzi"
+			}
+			"45"
+			{
+				"level"		"41"
+				"default"	"0"
+				"display"	"AN-M8 Smoke"
+				"weapons"	"weapon_m18"
+			}
+			"46"
+			{
+				"level"		"42"
+				"default"	"0"
+				"display"	"M1917"
+				"weapons"	"weapon_m1917"
+			}
+			"47"
+			{
+				"level"		"43"
+				"default"	"0"
+				"display"	"China Lake Grenade Launcher"
+				"weapons"	"weapon_china_lake"
+			}
+			"48"
+			{
+				"level"		"44"
+				"default"	"0"
+				"display"	"SW M10"
+				"weapons"	"weapon_swm10"
+			}
+			"49"
+			{
+				"level"		"45"
+				"default"	"0"
+				"display"	"XM202 FLASH"
+				"weapons"	"weapon_xm202"
+			}
+			"50"
+			{
+				"level"		"46"
+				"default"	"0"
+				"display"	"Dual UZI SOG"
+				"weapons"	"weapon_dual_uzi_sog"
+			}
+			"51"
+			{
+				"level"		"47"
+				"default"	"0"
+				"display"	"Dual Browning Hi-Power"
+				"weapons"	"weapon_dual_hp"
+			}
+			"52"
+			{
+				"level"		"48"
+				"default"	"0"
+				"display"	"Dual Luger P08"
+				"weapons"	"weapon_dual_luger"
+			}
+			"53"
+			{
+				"level"		"49"
+				"default"	"0"
+				"display"	"Dual Baby Browning"
+				"weapons"	"weapon_dual_baby_browning"
+			}
+			"54"
+			{
+				"level"		"50"
+				"default"	"0"
+				"display"	"Dual M1917"
+				"weapons"	"weapon_dual_m1917"
+			}
+			"55"
+			{
+				"level"		"51"
+				"default"	"0"
+				"display"	"Dual SW M39"
+				"weapons"	"weapon_dual_mk22"
+			}
+			"56"
+			{
+				"level"		"52"
+				"default"	"0"
+				"display"	"Dual MAC-10"
+				"weapons"	"weapon_dual_mac10"
+			}
+			"57"
+			{
+				"level"		"53"
+				"default"	"0"
+				"display"	"Walther P38"
+				"weapons"	"weapon_p38"
+			}
+			"58"
+			{
+				"level"		"54"
+				"default"	"0"
+				"display"	"Dual Blackhawk"
+				"weapons"	"weapon_dual_blackhawk"
+			}
+			"59"
+			{
+				"level"		"55"
+				"default"	"0"
+				"display"	"Dual M1911A1"
+				"weapons"	"weapon_dual_m1911"
+			}
+			"60"
+			{
+				"level"		"56"
+				"default"	"0"
+				"display"	"Dual QSPR"
+				"weapons"	"weapon_dual_qspr"
+			}
+			"61"
+			{
+				"level"		"57"
+				"default"	"0"
+				"display"	"Blackhawk"
+				"weapons"	"weapon_blackhawk"
+			}
+			"62"
+			{
+				"level"		"58"
+				"default"	"0"
+				"display"	"Dual MAC-10 SOG"
+				"weapons"	"weapon_dual_mac10_sog"
+			}
+			"63"
+			{
+				"level"		"59"
+				"default"	"0"
+				"display"	"Dual Walther P38"
+				"weapons"	"weapon_dual_p38"
+			}
+			"64"
+			{
+				"level"		"60"
+				"default"	"0"
+				"display"	"Dual SW M12"
+				"weapons"	"weapon_dual_swm12"
+			}
+		}
+		"Radioman"
+		{
+			"1"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M1A1 Carbine Para"
+				"weapons"	"weapon_m1c"
+			}
+			"2"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M1911A1"
+				"weapons"	"weapon_m1911"
+			}
+			"3"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M7 Bayonet"
+				"weapons"	"weapon_m7_bayonet"
+			}
+			"4"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"V-40 Mini Grenade"
+				"weapons"	"weapon_v40"
+			}
+			"5"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M18 Smoke"
+				"weapons"	"weapon_m18r"
+			}
+			"6"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"Binoculars"
+				"weapons"	"weapon_binoculars_us"
+			}
+			"7"
+			{
+				"level"		"2"
+				"default"	"0"
+				"display"	"M50 Reising"
+				"weapons"	"weapon_m50r"
+			}
+			"8"
+			{
+				"level"		"3"
+				"default"	"0"
+				"display"	"M60 Reising"
+				"weapons"	"weapon_m60r"
+			}
+			"9"
+			{
+				"level"		"4"
+				"default"	"0"
+				"display"	"M1917"
+				"weapons"	"weapon_m1917"
+			}
+			"10"
+			{
+				"level"		"5"
+				"default"	"0"
+				"display"	"M1A1 Carbine SOG"
+				"weapons"	"weapon_m1c_sog"
+			}
+			"11"
+			{
+				"level"		"6"
+				"default"	"0"
+				"display"	"M1A1 Thompson"
+				"weapons"	"weapon_m1a1"
+			}
+			"12"
+			{
+				"level"		"7"
+				"default"	"0"
+				"display"	"M17 Rifle Grenade"
+				"weapons"	"weapon_m1c_riflegrenade"
+			}
+			"13"
+			{
+				"level"		"8"
+				"default"	"0"
+				"display"	"Sten Gun"
+				"weapons"	"weapon_stenmk2"
+			}
+			"14"
+			{
+				"level"		"9"
+				"default"	"0"
+				"display"	"Sten Gun SOG"
+				"weapons"	"weapon_stenmk2_sog"
+			}
+			"15"
+			{
+				"level"		"10"
+				"default"	"0"
+				"display"	"Crowbar"
+				"weapons"	"weapon_crowbar"
+			}
+			"16"
+			{
+				"level"		"11"
+				"default"	"0"
+				"display"	"M1A1 Thompson SOG"
+				"weapons"	"weapon_m1a1_sog"
+			}
+			"17"
+			{
+				"level"		"12"
+				"default"	"0"
+				"display"	"M55 Reising Para"
+				"weapons"	"weapon_m55r"
+			}
+			"18"
+			{
+				"level"		"13"
+				"default"	"0"
+				"display"	"Owen Gun"
+				"weapons"	"weapon_owen_gun"
+			}
+			"19"
+			{
+				"level"		"14"
+				"default"	"0"
+				"display"	"M17 Gas Mask"
+				"weapons"	"weapon_gasmask_us"
+			}
+			"20"
+			{
+				"level"		"15"
+				"default"	"0"
+				"display"	"Carl Gustaf M/45 SOG"
+				"weapons"	"weapon_m45_sog"
+			}
+			"21"
+			{
+				"level"		"16"
+				"default"	"0"
+				"display"	"Madsen M/50"
+				"weapons"	"weapon_m50"
+			}
+			"22"
+			{
+				"level"		"17"
+				"default"	"0"
+				"display"	"SW M10"
+				"weapons"	"weapon_swm10"
+			}
+			"23"
+			{
+				"level"		"18"
+				"default"	"0"
+				"display"	"Remington M870"
+				"weapons"	"weapon_m870"
+			}
+			"24"
+			{
+				"level"		"19"
+				"default"	"0"
+				"display"	"M3A1 Grease Gun"
+				"weapons"	"weapon_m3a1"
+			}
+			"25"
+			{
+				"level"		"20"
+				"default"	"0"
+				"display"	"M1942 Machete"
+				"weapons"	"weapon_m1942"
+			}
+			"26"
+			{
+				"level"		"21"
+				"default"	"0"
+				"display"	"M3A1 Grease Gun SOG"
+				"weapons"	"weapon_m3a1_sog"
+			}
+			"27"
+			{
+				"level"		"22"
+				"default"	"0"
+				"display"	"UZI"
+				"weapons"	"weapon_uzi"
+			}
+			"28"
+			{
+				"level"		"23"
+				"default"	"0"
+				"display"	"Baby Browning"
+				"weapons"	"weapon_baby_browning"
+			}
+			"29"
+			{
+				"level"		"24"
+				"default"	"0"
+				"display"	"Carl Gustaf M/45"
+				"weapons"	"weapon_m45"
+			}
+			"30"
+			{
+				"level"		"25"
+				"default"	"0"
+				"display"	"Sterling L34A1 SASR"
+				"weapons"	"weapon_sterling_sog"
+			}
+			"31"
+			{
+				"level"		"26"
+				"default"	"0"
+				"display"	"AMES 1966 Shovel"
+				"weapons"	"weapon_shovel_us"
+			}
+			"32"
+			{
+				"level"		"27"
+				"default"	"0"
+				"display"	"UZI SOG"
+				"weapons"	"weapon_uzi_sog"
+			}
+			"33"
+			{
+				"level"		"28"
+				"default"	"0"
+				"display"	"Stoner 63A Carbine"
+				"weapons"	"weapon_stoner63_c"
+			}
+			"34"
+			{
+				"level"		"29"
+				"default"	"0"
+				"display"	"Browning Hi-Power"
+				"weapons"	"weapon_hp"
+			}
+			"35"
+			{
+				"level"		"30"
+				"default"	"0"
+				"display"	"XM177 SOG"
+				"weapons"	"weapon_xm177"
+			}
+			"36"
+			{
+				"level"		"31"
+				"default"	"0"
+				"display"	"Sterling L2A3"
+				"weapons"	"weapon_sterling"
+			}
+			"37"
+			{
+				"level"		"32"
+				"default"	"0"
+				"display"	"Luger P08"
+				"weapons"	"weapon_luger"
+			}
+			"38"
+			{
+				"level"		"33"
+				"default"	"0"
+				"display"	"XM607"
+				"weapons"	"weapon_m607"
+			}
+			"39"
+			{
+				"level"		"34"
+				"default"	"0"
+				"display"	"XM177E2"
+				"weapons"	"weapon_car15"
+			}
+			"40"
+			{
+				"level"		"35"
+				"default"	"0"
+				"display"	"M12 Beretta"
+				"weapons"	"weapon_m12"
+			}
+			"41"
+			{
+				"level"		"36"
+				"default"	"0"
+				"display"	"SW M39"
+				"weapons"	"weapon_mk22"
+			}
+			"42"
+			{
+				"level"		"37"
+				"default"	"0"
+				"display"	"F1"
+				"weapons"	"weapon_f1"
+			}
+			"43"
+			{
+				"level"		"38"
+				"default"	"0"
+				"display"	"SW M76"
+				"weapons"	"weapon_swm76"
+			}
+			"44"
+			{
+				"level"		"39"
+				"default"	"0"
+				"display"	"SW M12"
+				"weapons"	"weapon_swm12"
+			}
+			"45"
+			{
+				"level"		"40"
+				"default"	"0"
+				"display"	"SW M76 SOG"
+				"weapons"	"weapon_swm76_sog"
+			}
+			"46"
+			{
+				"level"		"41"
+				"default"	"0"
+				"display"	"MAC-10"
+				"weapons"	"weapon_mac10"
+			}
+			"47"
+			{
+				"level"		"42"
+				"default"	"0"
+				"display"	"QSPR"
+				"weapons"	"weapon_qspr"
+			}
+			"48"
+			{
+				"level"		"43"
+				"default"	"0"
+				"display"	"MAC-10 SOG"
+				"weapons"	"weapon_mac10_sog"
+			}
+			"49"
+			{
+				"level"		"44"
+				"default"	"0"
+				"display"	"Dual M1911A1"
+				"weapons"	"weapon_dual_m1911"
+			}
+			"50"
+			{
+				"level"		"45"
+				"default"	"0"
+				"display"	"AN-M8 Smoke"
+				"weapons"	"weapon_m18"
+			}
+			"51"
+			{
+				"level"		"46"
+				"default"	"0"
+				"display"	"Dual UZI"
+				"weapons"	"weapon_dual_uzi"
+			}
+			"52"
+			{
+				"level"		"47"
+				"default"	"0"
+				"display"	"Dual SW M10"
+				"weapons"	"weapon_dual_swm10"
+			}
+			"53"
+			{
+				"level"		"48"
+				"default"	"0"
+				"display"	"Dual Walther P38"
+				"weapons"	"weapon_dual_p38"
+			}
+			"54"
+			{
+				"level"		"49"
+				"default"	"0"
+				"display"	"Blackhawk"
+				"weapons"	"weapon_blackhawk"
+			}
+			"55"
+			{
+				"level"		"50"
+				"default"	"0"
+				"display"	"Dual UZI SOG"
+				"weapons"	"weapon_dual_uzi_sog"
+			}
+			"56"
+			{
+				"level"		"51"
+				"default"	"0"
+				"display"	"Dual Browning Hi-Power"
+				"weapons"	"weapon_dual_hp"
+			}
+			"57"
+			{
+				"level"		"52"
+				"default"	"0"
+				"display"	"Dual QSPR"
+				"weapons"	"weapon_dual_qspr"
+			}
+			"58"
+			{
+				"level"		"53"
+				"default"	"0"
+				"display"	"Dual Baby Browning"
+				"weapons"	"weapon_dual_baby_browning"
+			}
+			"59"
+			{
+				"level"		"54"
+				"default"	"0"
+				"display"	"Dual Luger P08"
+				"weapons"	"weapon_dual_luger"
+			}
+			"60"
+			{
+				"level"		"55"
+				"default"	"0"
+				"display"	"Dual MAC-10 SOG"
+				"weapons"	"weapon_dual_mac10_sog"
+			}
+			"61"
+			{
+				"level"		"56"
+				"default"	"0"
+				"display"	"Dual M1917"
+				"weapons"	"weapon_dual_m1917"
+			}
+			"62"
+			{
+				"level"		"57"
+				"default"	"0"
+				"display"	"Walther P38"
+				"weapons"	"weapon_p38"
+			}
+			"63"
+			{
+				"level"		"58"
+				"default"	"0"
+				"display"	"Dual Blackhawk"
+				"weapons"	"weapon_dual_blackhawk"
+			}
+			"64"
+			{
+				"level"		"59"
+				"default"	"0"
+				"display"	"Dual MAC-10"
+				"weapons"	"weapon_dual_mac10"
+			}
+			"65"
+			{
+				"level"		"60"
+				"default"	"0"
+				"display"	"Dual SW M39"
+				"weapons"	"weapon_dual_mk22"
+			}
+			"66"
+			{
+				"level"		"61"
+				"default"	"0"
+				"display"	"Dual SW M12"
+				"weapons"	"weapon_dual_swm12"
+			}
+		}
+		"Gunner"
+		{
+			"1"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M60"
+				"weapons"	"weapon_m60"
+			}
+			"2"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M1911A1"
+				"weapons"	"weapon_m1911"
+			}
+			"3"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M7 Bayonet"
+				"weapons"	"weapon_m7_bayonet"
+			}
+			"4"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M26 Frag Grenade"
+				"weapons"	"weapon_m26"
+			}
+			"5"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M18 Smoke"
+				"weapons"	"weapon_m18r"
+			}
+			"6"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"Ammunition Box"
+				"weapons"	"weapon_ammobox_us"
+			}
+			"7"
+			{
+				"level"		"2"
+				"default"	"0"
+				"display"	"M1918A2 BAR"
+				"weapons"	"weapon_m1918_bar"
+			}
+			"8"
+			{
+				"level"		"3"
+				"default"	"0"
+				"display"	"SW M10"
+				"weapons"	"weapon_swm10"
+			}
+			"9"
+			{
+				"level"		"4"
+				"default"	"0"
+				"display"	"M1919A6"
+				"weapons"	"weapon_m1919a6"
+			}
+			"10"
+			{
+				"level"		"5"
+				"default"	"0"
+				"display"	"MK3A2 High Explosive"
+				"weapons"	"weapon_mk3a2"
+			}
+			"11"
+			{
+				"level"		"6"
+				"default"	"0"
+				"display"	"M60 Belt"
+				"weapons"	"weapon_m60b"
+			}
+			"12"
+			{
+				"level"		"7"
+				"default"	"0"
+				"display"	"AMES 1966 Shovel"
+				"weapons"	"weapon_shovel_us"
+			}
+			"13"
+			{
+				"level"		"8"
+				"default"	"0"
+				"display"	"AN-M8 Smoke"
+				"weapons"	"weapon_m18"
+			}
+			"14"
+			{
+				"level"		"9"
+				"default"	"0"
+				"display"	"L2A1"
+				"weapons"	"weapon_l2a1"
+			}
+			"15"
+			{
+				"level"		"10"
+				"default"	"0"
+				"display"	"M17 Gas Mask"
+				"weapons"	"weapon_gasmask_us"
+			}
+			"16"
+			{
+				"level"		"11"
+				"default"	"0"
+				"display"	"Luger P08"
+				"weapons"	"weapon_luger"
+			}
+			"17"
+			{
+				"level"		"12"
+				"default"	"0"
+				"display"	"M14E2"
+				"weapons"	"weapon_m14e2"
+			}
+			"18"
+			{
+				"level"		"13"
+				"default"	"0"
+				"display"	"Mk 2 Frag Grenade"
+				"weapons"	"weapon_mk2"
+			}
+			"19"
+			{
+				"level"		"14"
+				"default"	"0"
+				"display"	"RPD SOG"
+				"weapons"	"weapon_rpd_sog"
+			}
+			"20"
+			{
+				"level"		"15"
+				"default"	"0"
+				"display"	"M1942 Machete"
+				"weapons"	"weapon_m1942"
+			}
+			"21"
+			{
+				"level"		"16"
+				"default"	"0"
+				"display"	"M1917"
+				"weapons"	"weapon_m1917"
+			}
+			"22"
+			{
+				"level"		"17"
+				"default"	"0"
+				"display"	"Stoner 63A Bren"
+				"weapons"	"weapon_stoner63_b"
+			}
+			"23"
+			{
+				"level"		"18"
+				"default"	"0"
+				"display"	"Crowbar"
+				"weapons"	"weapon_crowbar"
+			}
+			"24"
+			{
+				"level"		"19"
+				"default"	"0"
+				"display"	"Baby Browning"
+				"weapons"	"weapon_baby_browning"
+			}
+			"25"
+			{
+				"level"		"20"
+				"default"	"0"
+				"display"	"Stoner 63A Commando"
+				"weapons"	"weapon_stoner63"
+			}
+			"26"
+			{
+				"level"		"21"
+				"default"	"0"
+				"display"	"Browning Hi-Power"
+				"weapons"	"weapon_hp"
+			}
+			"27"
+			{
+				"level"		"22"
+				"default"	"0"
+				"display"	"Stoner 63A LMG"
+				"weapons"	"weapon_stoner63_l"
+			}
+			"28"
+			{
+				"level"		"23"
+				"default"	"0"
+				"display"	"SW M39"
+				"weapons"	"weapon_mk22"
+			}
+			"29"
+			{
+				"level"		"24"
+				"default"	"0"
+				"display"	"SW M12"
+				"weapons"	"weapon_swm12"
+			}
+			"30"
+			{
+				"level"		"25"
+				"default"	"0"
+				"display"	"M16A1 XM3"
+				"weapons"	"weapon_m16a1_xm3"
+			}
+			"31"
+			{
+				"level"		"26"
+				"default"	"0"
+				"display"	"QSPR"
+				"weapons"	"weapon_qspr"
+			}
+			"32"
+			{
+				"level"		"27"
+				"default"	"0"
+				"display"	"Dual SW M10"
+				"weapons"	"weapon_dual_swm10"
+			}
+			"33"
+			{
+				"level"		"28"
+				"default"	"0"
+				"display"	"Dual M1917"
+				"weapons"	"weapon_dual_m1917"
+			}
+			"34"
+			{
+				"level"		"29"
+				"default"	"0"
+				"display"	"Dual M1911A1"
+				"weapons"	"weapon_dual_m1911"
+			}
+			"35"
+			{
+				"level"		"30"
+				"default"	"0"
+				"display"	"Dual Baby Browning"
+				"weapons"	"weapon_dual_baby_browning"
+			}
+			"36"
+			{
+				"level"		"31"
+				"default"	"0"
+				"display"	"Dual Luger P08"
+				"weapons"	"weapon_dual_luger"
+			}
+			"37"
+			{
+				"level"		"32"
+				"default"	"0"
+				"display"	"Dual Browning Hi-Power"
+				"weapons"	"weapon_dual_hp"
+			}
+			"38"
+			{
+				"level"		"33"
+				"default"	"0"
+				"display"	"Dual Walther P38"
+				"weapons"	"weapon_dual_p38"
+			}
+			"39"
+			{
+				"level"		"34"
+				"default"	"0"
+				"display"	"Blackhawk"
+				"weapons"	"weapon_blackhawk"
+			}
+			"40"
+			{
+				"level"		"35"
+				"default"	"0"
+				"display"	"Dual Blackhawk"
+				"weapons"	"weapon_dual_blackhawk"
+			}
+			"41"
+			{
+				"level"		"36"
+				"default"	"0"
+				"display"	"Walther P38"
+				"weapons"	"weapon_p38"
+			}
+			"42"
+			{
+				"level"		"37"
+				"default"	"0"
+				"display"	"Dual SW M39"
+				"weapons"	"weapon_dual_mk22"
+			}
+			"43"
+			{
+				"level"		"38"
+				"default"	"0"
+				"display"	"Dual SW M12"
+				"weapons"	"weapon_dual_swm12"
+			}
+			"44"
+			{
+				"level"		"39"
+				"default"	"0"
+				"display"	"Dual QSPR"
+				"weapons"	"weapon_dual_qspr"
+			}
+		}
+		"Sniper"
+		{
+			"1"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M40"
+				"weapons"	"weapon_m40"
+			}
+			"2"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"Mk22 Mod 0 Hush Puppy"
+				"weapons"	"weapon_mk22_mod0"
+			}
+			"3"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M7 Bayonet"
+				"weapons"	"weapon_m7_bayonet"
+			}
+			"4"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M26 Frag Grenade"
+				"weapons"	"weapon_m26"
+			}
+			"5"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M18 Smoke"
+				"weapons"	"weapon_m18r"
+			}
+			"6"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"M8 Flaregun"
+				"weapons"	"weapon_m8"
+			}
+			"7"
+			{
+				"level"		"2"
+				"default"	"0"
+				"display"	"M1903A4 Springfield"
+				"weapons"	"weapon_m1903s"
+			}
+			"8"
+			{
+				"level"		"3"
+				"default"	"0"
+				"display"	"Walther PPK"
+				"weapons"	"weapon_ppk"
+			}
+			"9"
+			{
+				"level"		"4"
+				"default"	"0"
+				"display"	"Mk 2 Frag Grenade"
+				"weapons"	"weapon_mk2"
+			}
+			"10"
+			{
+				"level"		"5"
+				"default"	"0"
+				"display"	"M1D Garand"
+				"weapons"	"weapon_m1gs"
+			}
+			"11"
+			{
+				"level"		"6"
+				"default"	"0"
+				"display"	"M1905 Bayonet"
+				"weapons"	"weapon_m1905_bayonet"
+			}
+			"12"
+			{
+				"level"		"7"
+				"default"	"0"
+				"display"	"AN-M8 Smoke"
+				"weapons"	"weapon_m18"
+			}
+			"13"
+			{
+				"level"		"8"
+				"default"	"0"
+				"display"	"M17 Gas Mask"
+				"weapons"	"weapon_gasmask_us"
+			}
+			"14"
+			{
+				"level"		"9"
+				"default"	"0"
+				"display"	"M1903 Springfield"
+				"weapons"	"weapon_m1903"
+			}
+			"15"
+			{
+				"level"		"10"
+				"default"	"0"
+				"display"	"HDM"
+				"weapons"	"weapon_hdm"
+			}
+			"16"
+			{
+				"level"		"11"
+				"default"	"0"
+				"display"	"MK3A2 High Explosive"
+				"weapons"	"weapon_mk3a2"
+			}
+			"17"
+			{
+				"level"		"12"
+				"default"	"0"
+				"display"	"AMES 1966 Shovel"
+				"weapons"	"weapon_shovel_us"
+			}
+			"18"
+			{
+				"level"		"13"
+				"default"	"0"
+				"display"	"M656"
+				"weapons"	"weapon_m656"
+			}
+			"19"
+			{
+				"level"		"14"
+				"default"	"0"
+				"display"	"Welrod"
+				"weapons"	"weapon_welrod"
+			}
+			"20"
+			{
+				"level"		"15"
+				"default"	"0"
+				"display"	"M6A1 Gas"
+				"weapons"	"weapon_m6a1"
+			}
+			"21"
+			{
+				"level"		"16"
+				"default"	"0"
+				"display"	"M1942 Machete"
+				"weapons"	"weapon_m1942"
+			}
+			"22"
+			{
+				"level"		"17"
+				"default"	"0"
+				"display"	"XM21"
+				"weapons"	"weapon_m21s"
+			}
+			"23"
+			{
+				"level"		"18"
+				"default"	"0"
+				"display"	"M17 Rifle Grenade"
+				"weapons"	"weapon_m1903_riflegrenade"
+			}
+			"24"
+			{
+				"level"		"19"
+				"default"	"0"
+				"display"	"Crowbar"
+				"weapons"	"weapon_crowbar"
+			}
+			"25"
+			{
+				"level"		"20"
+				"default"	"0"
+				"display"	"Dual Walther PPK"
+				"weapons"	"weapon_dual_ppk"
+			}
+			"26"
+			{
+				"level"		"21"
+				"default"	"0"
+				"display"	"Montagnard Crossbow"
+				"weapons"	"weapon_crossbow"
+			}
+			"27"
+			{
+				"level"		"22"
+				"default"	"0"
+				"display"	"Dual HDM"
+				"weapons"	"weapon_dual_hdm"
+			}
+			"28"
+			{
+				"level"		"23"
+				"default"	"0"
+				"display"	"Dual Mk22 Mod 0 Hush Puppy"
+				"weapons"	"weapon_dual_mk22_mod0"
+			}
+		}
+	}
+	"VC"
+	{
+		"Assault"
+		{
+			"1"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"AK-47"
+				"weapons"	"weapon_ak47"
+			}
+			"2"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"TT-33"
+				"weapons"	"weapon_tt33"
+			}
+			"3"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"6H2 Bayonet"
+				"weapons"	"weapon_ak47_bayonet"
+			}
+			"4"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"RGD-5 Frag Grenade"
+				"weapons"	"weapon_rgd5"
+			}
+			"5"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"RGD-1 Smoke"
+				"weapons"	"weapon_css"
+			}
+			"6"
+			{
+				"level"		"2"
+				"default"	"0"
+				"display"	"M1897 Trench Gun"
+				"weapons"	"weapon_m1897"
+			}
+			"7"
+			{
+				"level"		"3"
+				"default"	"0"
+				"display"	"Karabiner 98k"
+				"weapons"	"weapon_kar98k"
+			}
+			"8"
+			{
+				"level"		"4"
+				"default"	"0"
+				"display"	"Nagant M1895"
+				"weapons"	"weapon_m1895"
+			}
+			"9"
+			{
+				"level"		"5"
+				"default"	"0"
+				"display"	"MAS-36/51"
+				"weapons"	"weapon_mas36"
+			}
+			"10"
+			{
+				"level"		"6"
+				"default"	"0"
+				"display"	"Molotov"
+				"weapons"	"weapon_molotov"
+			}
+			"11"
+			{
+				"level"		"7"
+				"default"	"0"
+				"display"	"Mosin-Nagant M91/30"
+				"weapons"	"weapon_m91"
+			}
+			"12"
+			{
+				"level"		"8"
+				"default"	"0"
+				"display"	"Sickle"
+				"weapons"	"weapon_sickle"
+			}
+			"13"
+			{
+				"level"		"9"
+				"default"	"0"
+				"display"	"Mosin-Nagant M38"
+				"weapons"	"weapon_m38"
+			}
+			"14"
+			{
+				"level"		"10"
+				"default"	"0"
+				"display"	"Type 65 Gas Mask"
+				"weapons"	"weapon_gasmask_vc"
+			}
+			"15"
+			{
+				"level"		"11"
+				"default"	"0"
+				"display"	"MAS-36 CR39 Para"
+				"weapons"	"weapon_mas36_cr39"
+			}
+			"16"
+			{
+				"level"		"12"
+				"default"	"0"
+				"display"	"Karabiner 98k ZF41"
+				"weapons"	"weapon_kar98k_zf41"
+			}
+			"17"
+			{
+				"level"		"13"
+				"default"	"0"
+				"display"	"MAS-M1892"
+				"weapons"	"weapon_lebel"
+			}
+			"18"
+			{
+				"level"		"14"
+				"default"	"0"
+				"display"	"PPSh-41 Drum"
+				"weapons"	"weapon_ppsh41d"
+			}
+			"19"
+			{
+				"level"		"15"
+				"default"	"0"
+				"display"	"Type 67 HE Grenade"
+				"weapons"	"weapon_csg2"
+			}
+			"20"
+			{
+				"level"		"16"
+				"default"	"0"
+				"display"	"AVT-40"
+				"weapons"	"weapon_svt40"
+			}
+			"21"
+			{
+				"level"		"17"
+				"default"	"0"
+				"display"	"Type 30 Bayonet"
+				"weapons"	"weapon_type30_bayonet"
+			}
+			"22"
+			{
+				"level"		"18"
+				"default"	"0"
+				"display"	"StG 44"
+				"weapons"	"weapon_stg44"
+			}
+			"23"
+			{
+				"level"		"19"
+				"default"	"0"
+				"display"	"Ruby"
+				"weapons"	"weapon_ruby"
+			}
+			"24"
+			{
+				"level"		"20"
+				"default"	"0"
+				"display"	"StG 44 ZF4"
+				"weapons"	"weapon_stg44s"
+			}
+			"25"
+			{
+				"level"		"21"
+				"default"	"0"
+				"display"	"StG 44 ZF41"
+				"weapons"	"weapon_stg44_zf41"
+			}
+			"26"
+			{
+				"level"		"22"
+				"default"	"0"
+				"display"	"ChiCom Frag Grenade"
+				"weapons"	"weapon_csg"
+			}
+			"27"
+			{
+				"level"		"23"
+				"default"	"0"
+				"display"	"MAS-49"
+				"weapons"	"weapon_mas49"
+			}
+			"28"
+			{
+				"level"		"24"
+				"default"	"0"
+				"display"	"ChiCom Shovel"
+				"weapons"	"weapon_shovel_vc"
+			}
+			"29"
+			{
+				"level"		"25"
+				"default"	"0"
+				"display"	"Type 56-1"
+				"weapons"	"weapon_type56"
+			}
+			"30"
+			{
+				"level"		"26"
+				"default"	"0"
+				"display"	"Walther P38"
+				"weapons"	"weapon_p38"
+			}
+			"31"
+			{
+				"level"		"27"
+				"default"	"0"
+				"display"	"Type 58"
+				"weapons"	"weapon_type58"
+			}
+			"32"
+			{
+				"level"		"28"
+				"default"	"0"
+				"display"	"F1/N60 Rifle Grenade"
+				"weapons"	"weapon_kar98k_riflegrenade;weapon_kbkg60_riflegrenade;weapon_m38_riflegrenade;weapon_m91_riflegrenade;weapon_mas36_riflegrenade;weapon_mas49_riflegrenade;weapon_type63_riflegrenade"
+			}
+			"33"
+			{
+				"level"		"29"
+				"default"	"0"
+				"display"	"AKM"
+				"weapons"	"weapon_akm"
+			}
+			"34"
+			{
+				"level"		"30"
+				"default"	"0"
+				"display"	"Crowbar"
+				"weapons"	"weapon_crowbar"
+			}
+			"35"
+			{
+				"level"		"31"
+				"default"	"0"
+				"display"	"vz. 58"
+				"weapons"	"weapon_vz58"
+			}
+			"36"
+			{
+				"level"		"32"
+				"default"	"0"
+				"display"	"Kbkg wz. 60"
+				"weapons"	"weapon_kbkg60"
+			}
+			"37"
+			{
+				"level"		"33"
+				"default"	"0"
+				"display"	"Mauser C96"
+				"weapons"	"weapon_c96"
+			}
+			"38"
+			{
+				"level"		"34"
+				"default"	"0"
+				"display"	"PM md. 63"
+				"weapons"	"weapon_md63"
+			}
+			"39"
+			{
+				"level"		"35"
+				"default"	"0"
+				"display"	"Type 14 Nambu"
+				"weapons"	"weapon_type14"
+			}
+			"40"
+			{
+				"level"		"36"
+				"default"	"0"
+				"display"	"Type 63"
+				"weapons"	"weapon_type63"
+			}
+			"41"
+			{
+				"level"		"37"
+				"default"	"0"
+				"display"	"MAS-35SM1"
+				"weapons"	"weapon_mle1935"
+			}
+			"42"
+			{
+				"level"		"38"
+				"default"	"0"
+				"display"	"Type 63 Para"
+				"weapons"	"weapon_type63_sog"
+			}
+			"43"
+			{
+				"level"		"39"
+				"default"	"0"
+				"display"	"Makarov"
+				"weapons"	"weapon_pm"
+			}
+			"44"
+			{
+				"level"		"40"
+				"default"	"0"
+				"display"	"AMD-65"
+				"weapons"	"weapon_amd65"
+			}
+			"45"
+			{
+				"level"		"41"
+				"default"	"0"
+				"display"	"Luger P08"
+				"weapons"	"weapon_luger"
+			}
+			"46"
+			{
+				"level"		"42"
+				"default"	"0"
+				"display"	"Browning Auto-5"
+				"weapons"	"weapon_auto5"
+			}
+			"47"
+			{
+				"level"		"43"
+				"default"	"0"
+				"display"	"Dual Type 14 Nambu"
+				"weapons"	"weapon_dual_type14"
+			}
+			"48"
+			{
+				"level"		"44"
+				"default"	"0"
+				"display"	"Dual MAS-M1892"
+				"weapons"	"weapon_dual_lebel"
+			}
+			"49"
+			{
+				"level"		"45"
+				"default"	"0"
+				"display"	"Dual Fusil Robust"
+				"weapons"	"weapon_dual_robust"
+			}
+			"50"
+			{
+				"level"		"46"
+				"default"	"0"
+				"display"	"Dual Nagant M1895"
+				"weapons"	"weapon_dual_m1895"
+			}
+			"51"
+			{
+				"level"		"47"
+				"default"	"0"
+				"display"	"Dual Ruby"
+				"weapons"	"weapon_dual_ruby"
+			}
+			"52"
+			{
+				"level"		"48"
+				"default"	"0"
+				"display"	"M37 Ithaca Trench Gun"
+				"weapons"	"weapon_m37"
+			}
+			"53"
+			{
+				"level"		"49"
+				"default"	"0"
+				"display"	"Dual TT-33"
+				"weapons"	"weapon_dual_tt33"
+			}
+			"54"
+			{
+				"level"		"50"
+				"default"	"0"
+				"display"	"Homemade M1911"
+				"weapons"	"weapon_vcpistol2"
+			}
+			"55"
+			{
+				"level"		"51"
+				"default"	"0"
+				"display"	"Dual MAS-35SM1"
+				"weapons"	"weapon_dual_mle1935"
+			}
+			"56"
+			{
+				"level"		"52"
+				"default"	"0"
+				"display"	"PPSh-41 Double Drum"
+				"weapons"	"weapon_ppsh41dd"
+			}
+			"57"
+			{
+				"level"		"53"
+				"default"	"0"
+				"display"	"Dual Homemade M1911"
+				"weapons"	"weapon_dual_vcpistol2"
+			}
+			"58"
+			{
+				"level"		"54"
+				"default"	"0"
+				"display"	"Dual Luger P08"
+				"weapons"	"weapon_dual_luger"
+			}
+			"59"
+			{
+				"level"		"55"
+				"default"	"0"
+				"display"	"Homemade Carbine"
+				"weapons"	"weapon_vccarbine"
+			}
+			"60"
+			{
+				"level"		"56"
+				"default"	"0"
+				"display"	"Dual Makarov"
+				"weapons"	"weapon_dual_pm"
+			}
+			"61"
+			{
+				"level"		"57"
+				"default"	"0"
+				"display"	"Dual Walther P38"
+				"weapons"	"weapon_dual_p38"
+			}
+			"62"
+			{
+				"level"		"58"
+				"default"	"0"
+				"display"	"AKM GP-25"
+				"weapons"	"weapon_akm_gp25"
+			}
+			"63"
+			{
+				"level"		"59"
+				"default"	"0"
+				"display"	"Homemade Pistol"
+				"weapons"	"weapon_vcpistol"
+			}
+		}
+		"Medic"
+		{
+			"1"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"MAT-49"
+				"weapons"	"weapon_mat49"
+			}
+			"2"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"TT-33"
+				"weapons"	"weapon_tt33"
+			}
+			"3"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"6H2 Bayonet"
+				"weapons"	"weapon_ak47_bayonet"
+			}
+			"4"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"RGD-5 Frag Grenade"
+				"weapons"	"weapon_rgd5"
+			}
+			"5"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"RGD-1 Smoke"
+				"weapons"	"weapon_css"
+			}
+			"6"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"Medical Kit"
+				"weapons"	"weapon_medicbox_vc"
+			}
+			"7"
+			{
+				"level"		"2"
+				"default"	"0"
+				"display"	"Shanxi Type 17"
+				"weapons"	"weapon_type17"
+			}
+			"8"
+			{
+				"level"		"3"
+				"default"	"0"
+				"display"	"MAS-38"
+				"weapons"	"weapon_mas38"
+			}
+			"9"
+			{
+				"level"		"4"
+				"default"	"0"
+				"display"	"Mauser C96"
+				"weapons"	"weapon_c96"
+			}
+			"10"
+			{
+				"level"		"5"
+				"default"	"0"
+				"display"	"PPS-43"
+				"weapons"	"weapon_pps43"
+			}
+			"11"
+			{
+				"level"		"6"
+				"default"	"0"
+				"display"	"F1/N60 Rifle Grenade"
+				"weapons"	"weapon_sks_riflegrenade"
+			}
+			"12"
+			{
+				"level"		"7"
+				"default"	"0"
+				"display"	"MP 40"
+				"weapons"	"weapon_mp40"
+			}
+			"13"
+			{
+				"level"		"8"
+				"default"	"0"
+				"display"	"ChiCom Shovel"
+				"weapons"	"weapon_shovel_vc"
+			}
+			"14"
+			{
+				"level"		"9"
+				"default"	"0"
+				"display"	"PPSh-41"
+				"weapons"	"weapon_ppsh41"
+			}
+			"15"
+			{
+				"level"		"10"
+				"default"	"0"
+				"display"	"Type 65 Gas Mask"
+				"weapons"	"weapon_gasmask_vc"
+			}
+			"16"
+			{
+				"level"		"11"
+				"default"	"0"
+				"display"	"vz. 48b/52"
+				"weapons"	"weapon_vz23"
+			}
+			"17"
+			{
+				"level"		"12"
+				"default"	"0"
+				"display"	"Ruby"
+				"weapons"	"weapon_ruby"
+			}
+			"18"
+			{
+				"level"		"13"
+				"default"	"0"
+				"display"	"SKS"
+				"weapons"	"weapon_sks"
+			}
+			"19"
+			{
+				"level"		"14"
+				"default"	"0"
+				"display"	"ChiCom Frag Grenade"
+				"weapons"	"weapon_csg"
+			}
+			"20"
+			{
+				"level"		"15"
+				"default"	"0"
+				"display"	"MAT-49 Suppressed"
+				"weapons"	"weapon_mat49_sog"
+			}
+			"21"
+			{
+				"level"		"16"
+				"default"	"0"
+				"display"	"APS"
+				"weapons"	"weapon_aps"
+			}
+			"22"
+			{
+				"level"		"17"
+				"default"	"0"
+				"display"	"Crowbar"
+				"weapons"	"weapon_crowbar"
+			}
+			"23"
+			{
+				"level"		"18"
+				"default"	"0"
+				"display"	"K-50M"
+				"weapons"	"weapon_k50m"
+			}
+			"24"
+			{
+				"level"		"19"
+				"default"	"0"
+				"display"	"MAS-35SM1"
+				"weapons"	"weapon_mle1935"
+			}
+			"25"
+			{
+				"level"		"20"
+				"default"	"0"
+				"display"	"vz. 61 Suppressed"
+				"weapons"	"weapon_vz61e_sog"
+			}
+			"26"
+			{
+				"level"		"21"
+				"default"	"0"
+				"display"	"Type 67 HE Grenade"
+				"weapons"	"weapon_csg2"
+			}
+			"27"
+			{
+				"level"		"22"
+				"default"	"0"
+				"display"	"vz. 61 Škorpion"
+				"weapons"	"weapon_vz61e"
+			}
+			"28"
+			{
+				"level"		"23"
+				"default"	"0"
+				"display"	"Sickle"
+				"weapons"	"weapon_sickle"
+			}
+			"29"
+			{
+				"level"		"24"
+				"default"	"0"
+				"display"	"PM-63 RAK"
+				"weapons"	"weapon_pm63"
+			}
+			"30"
+			{
+				"level"		"25"
+				"default"	"0"
+				"display"	"Type 14 Nambu"
+				"weapons"	"weapon_type14"
+			}
+			"31"
+			{
+				"level"		"26"
+				"default"	"0"
+				"display"	"MAT-49K"
+				"weapons"	"weapon_mat49k"
+			}
+			"32"
+			{
+				"level"		"27"
+				"default"	"0"
+				"display"	"Makarov"
+				"weapons"	"weapon_pm"
+			}
+			"33"
+			{
+				"level"		"28"
+				"default"	"0"
+				"display"	"M56"
+				"weapons"	"weapon_m56"
+			}
+			"34"
+			{
+				"level"		"29"
+				"default"	"0"
+				"display"	"Walther P38"
+				"weapons"	"weapon_p38"
+			}
+			"35"
+			{
+				"level"		"30"
+				"default"	"0"
+				"display"	"Type 64"
+				"weapons"	"weapon_type64"
+			}
+			"36"
+			{
+				"level"		"31"
+				"default"	"0"
+				"display"	"Dual MAS-M1892"
+				"weapons"	"weapon_dual_lebel"
+			}
+			"37"
+			{
+				"level"		"32"
+				"default"	"0"
+				"display"	"Mauser C96 (Stocked)"
+				"weapons"	"weapon_c96_stock"
+			}
+			"38"
+			{
+				"level"		"33"
+				"default"	"0"
+				"display"	"Dual Nagant M1895"
+				"weapons"	"weapon_dual_m1895"
+			}
+			"39"
+			{
+				"level"		"34"
+				"default"	"0"
+				"display"	"Nagant M1895"
+				"weapons"	"weapon_m1895"
+			}
+			"40"
+			{
+				"level"		"35"
+				"default"	"0"
+				"display"	"Dual vz. 48b/52"
+				"weapons"	"weapon_dual_vz23"
+			}
+			"41"
+			{
+				"level"		"36"
+				"default"	"0"
+				"display"	"MAS-M1892"
+				"weapons"	"weapon_lebel"
+			}
+			"42"
+			{
+				"level"		"37"
+				"default"	"0"
+				"display"	"Luger P08"
+				"weapons"	"weapon_luger"
+			}
+			"43"
+			{
+				"level"		"38"
+				"default"	"0"
+				"display"	"Dual vz. 61 Suppressed"
+				"weapons"	"weapon_dual_vz61e_sog"
+			}
+			"44"
+			{
+				"level"		"39"
+				"default"	"0"
+				"display"	"Dual Type 14 Nambu"
+				"weapons"	"weapon_dual_type14"
+			}
+			"45"
+			{
+				"level"		"40"
+				"default"	"0"
+				"display"	"Dual Luger P08"
+				"weapons"	"weapon_dual_luger"
+			}
+			"46"
+			{
+				"level"		"41"
+				"default"	"0"
+				"display"	"Dual APS"
+				"weapons"	"weapon_dual_aps"
+			}
+			"47"
+			{
+				"level"		"42"
+				"default"	"0"
+				"display"	"Dual Ruby"
+				"weapons"	"weapon_dual_ruby"
+			}
+			"48"
+			{
+				"level"		"43"
+				"default"	"0"
+				"display"	"Dual PM-63 RAK"
+				"weapons"	"weapon_dual_pm63"
+			}
+			"49"
+			{
+				"level"		"44"
+				"default"	"0"
+				"display"	"Dual Makarov"
+				"weapons"	"weapon_dual_pm"
+			}
+			"50"
+			{
+				"level"		"45"
+				"default"	"0"
+				"display"	"Dual TT-33"
+				"weapons"	"weapon_dual_tt33"
+			}
+			"51"
+			{
+				"level"		"46"
+				"default"	"0"
+				"display"	"Dual vz. 61 Škorpion"
+				"weapons"	"weapon_dual_vz61e"
+			}
+			"52"
+			{
+				"level"		"47"
+				"default"	"0"
+				"display"	"Dual MAS-35SM1"
+				"weapons"	"weapon_dual_mle1935"
+			}
+			"53"
+			{
+				"level"		"48"
+				"default"	"0"
+				"display"	"Dual Homemade M1911"
+				"weapons"	"weapon_dual_vcpistol2"
+			}
+			"54"
+			{
+				"level"		"49"
+				"default"	"0"
+				"display"	"Homemade Carbine"
+				"weapons"	"weapon_vccarbine"
+			}
+			"55"
+			{
+				"level"		"50"
+				"default"	"0"
+				"display"	"Dual Walther P38"
+				"weapons"	"weapon_dual_p38"
+			}
+			"56"
+			{
+				"level"		"51"
+				"default"	"0"
+				"display"	"Homemade Pistol"
+				"weapons"	"weapon_vcpistol"
+			}
+			"57"
+			{
+				"level"		"52"
+				"default"	"0"
+				"display"	"Homemade Sten"
+				"weapons"	"weapon_vcsmg"
+			}
+			"58"
+			{
+				"level"		"53"
+				"default"	"0"
+				"display"	"Homemade M1911"
+				"weapons"	"weapon_vcpistol2"
+			}
+		}
+		"Engineer"
+		{
+			"1"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"MAT-49"
+				"weapons"	"weapon_mat49"
+			}
+			"2"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"TT-33"
+				"weapons"	"weapon_tt33"
+			}
+			"3"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"6H2 Bayonet"
+				"weapons"	"weapon_ak47_bayonet"
+			}
+			"4"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"RGD-1 Smoke"
+				"weapons"	"weapon_css"
+			}
+			"5"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"RPG-7"
+				"weapons"	"weapon_rpg7"
+			}
+			"6"
+			{
+				"level"		"2"
+				"default"	"0"
+				"display"	"Fusil Robust"
+				"weapons"	"weapon_robust"
+			}
+			"7"
+			{
+				"level"		"3"
+				"default"	"0"
+				"display"	"MP 40"
+				"weapons"	"weapon_mp40"
+			}
+			"8"
+			{
+				"level"		"4"
+				"default"	"0"
+				"display"	"Ruby"
+				"weapons"	"weapon_ruby"
+			}
+			"9"
+			{
+				"level"		"5"
+				"default"	"0"
+				"display"	"vz. 48b/52"
+				"weapons"	"weapon_vz23"
+			}
+			"10"
+			{
+				"level"		"6"
+				"default"	"0"
+				"display"	"ChiCom Shovel"
+				"weapons"	"weapon_shovel_vc"
+			}
+			"11"
+			{
+				"level"		"7"
+				"default"	"0"
+				"display"	"Fusil Robust Sawed Off"
+				"weapons"	"weapon_robust_sog"
+			}
+			"12"
+			{
+				"level"		"8"
+				"default"	"0"
+				"display"	"PTRD-41"
+				"weapons"	"weapon_ptrd"
+			}
+			"13"
+			{
+				"level"		"9"
+				"default"	"0"
+				"display"	"MAS-38"
+				"weapons"	"weapon_mas38"
+			}
+			"14"
+			{
+				"level"		"10"
+				"default"	"0"
+				"display"	"Type 65 Gas Mask"
+				"weapons"	"weapon_gasmask_vc"
+			}
+			"15"
+			{
+				"level"		"11"
+				"default"	"0"
+				"display"	"MAT-49 Suppressed"
+				"weapons"	"weapon_mat49_sog"
+			}
+			"16"
+			{
+				"level"		"12"
+				"default"	"0"
+				"display"	"Mauser C96"
+				"weapons"	"weapon_c96"
+			}
+			"17"
+			{
+				"level"		"13"
+				"default"	"0"
+				"display"	"PPSh-41"
+				"weapons"	"weapon_ppsh41"
+			}
+			"18"
+			{
+				"level"		"14"
+				"default"	"0"
+				"display"	"Crowbar"
+				"weapons"	"weapon_crowbar"
+			}
+			"19"
+			{
+				"level"		"15"
+				"default"	"0"
+				"display"	"PPS-43"
+				"weapons"	"weapon_pps43"
+			}
+			"20"
+			{
+				"level"		"16"
+				"default"	"0"
+				"display"	"OZM-4 Mine"
+				"weapons"	"weapon_rg42"
+			}
+			"21"
+			{
+				"level"		"17"
+				"default"	"0"
+				"display"	"MAT-49K"
+				"weapons"	"weapon_mat49k"
+			}
+			"22"
+			{
+				"level"		"18"
+				"default"	"0"
+				"display"	"Type 14 Nambu"
+				"weapons"	"weapon_type14"
+			}
+			"23"
+			{
+				"level"		"19"
+				"default"	"0"
+				"display"	"M56"
+				"weapons"	"weapon_m56"
+			}
+			"24"
+			{
+				"level"		"20"
+				"default"	"0"
+				"display"	"Sickle"
+				"weapons"	"weapon_sickle"
+			}
+			"25"
+			{
+				"level"		"21"
+				"default"	"0"
+				"display"	"APS"
+				"weapons"	"weapon_aps"
+			}
+			"26"
+			{
+				"level"		"22"
+				"default"	"0"
+				"display"	"LPO-50 Flamethrower"
+				"weapons"	"weapon_lpo50"
+			}
+			"27"
+			{
+				"level"		"23"
+				"default"	"0"
+				"display"	"K-50M"
+				"weapons"	"weapon_k50m"
+			}
+			"28"
+			{
+				"level"		"24"
+				"default"	"0"
+				"display"	"MAS-35SM1"
+				"weapons"	"weapon_mle1935"
+			}
+			"29"
+			{
+				"level"		"25"
+				"default"	"0"
+				"display"	"vz. 61 Suppressed"
+				"weapons"	"weapon_vz61e_sog"
+			}
+			"30"
+			{
+				"level"		"26"
+				"default"	"0"
+				"display"	"RPG-2"
+				"weapons"	"weapon_rpg2"
+			}
+			"31"
+			{
+				"level"		"27"
+				"default"	"0"
+				"display"	"Type 64"
+				"weapons"	"weapon_type64"
+			}
+			"32"
+			{
+				"level"		"28"
+				"default"	"0"
+				"display"	"Walther P38"
+				"weapons"	"weapon_p38"
+			}
+			"33"
+			{
+				"level"		"29"
+				"default"	"0"
+				"display"	"PM-63 RAK"
+				"weapons"	"weapon_pm63"
+			}
+			"34"
+			{
+				"level"		"30"
+				"default"	"0"
+				"display"	"Makarov"
+				"weapons"	"weapon_pm"
+			}
+			"35"
+			{
+				"level"		"31"
+				"default"	"0"
+				"display"	"vz. 61 Škorpion"
+				"weapons"	"weapon_vz61e"
+			}
+			"36"
+			{
+				"level"		"32"
+				"default"	"0"
+				"display"	"MAS-M1892"
+				"weapons"	"weapon_lebel"
+			}
+			"37"
+			{
+				"level"		"33"
+				"default"	"0"
+				"display"	"Dual Fusil Robust"
+				"weapons"	"weapon_dual_robust"
+			}
+			"38"
+			{
+				"level"		"34"
+				"default"	"0"
+				"display"	"Dynamite"
+				"weapons"	"weapon_dynamite"
+			}
+			"39"
+			{
+				"level"		"35"
+				"default"	"0"
+				"display"	"Dual MAS-M1892"
+				"weapons"	"weapon_dual_lebel"
+			}
+			"40"
+			{
+				"level"		"36"
+				"default"	"0"
+				"display"	"Dual APS"
+				"weapons"	"weapon_dual_aps"
+			}
+			"41"
+			{
+				"level"		"37"
+				"default"	"0"
+				"display"	"Kolos AA Rocket Launcher"
+				"weapons"	"weapon_kolos"
+			}
+			"42"
+			{
+				"level"		"38"
+				"default"	"0"
+				"display"	"Dual Nagant M1895"
+				"weapons"	"weapon_dual_m1895"
+			}
+			"43"
+			{
+				"level"		"39"
+				"default"	"0"
+				"display"	"Dual vz. 48b/52"
+				"weapons"	"weapon_dual_vz23"
+			}
+			"44"
+			{
+				"level"		"40"
+				"default"	"0"
+				"display"	"Nagant M1895"
+				"weapons"	"weapon_m1895"
+			}
+			"45"
+			{
+				"level"		"41"
+				"default"	"0"
+				"display"	"Dual TT-33"
+				"weapons"	"weapon_dual_tt33"
+			}
+			"46"
+			{
+				"level"		"42"
+				"default"	"0"
+				"display"	"Dual vz. 61 Suppressed"
+				"weapons"	"weapon_dual_vz61e_sog"
+			}
+			"47"
+			{
+				"level"		"43"
+				"default"	"0"
+				"display"	"Dual MAS-35SM1"
+				"weapons"	"weapon_dual_mle1935"
+			}
+			"48"
+			{
+				"level"		"44"
+				"default"	"0"
+				"display"	"Dual Homemade M1911"
+				"weapons"	"weapon_dual_vcpistol2"
+			}
+			"49"
+			{
+				"level"		"45"
+				"default"	"0"
+				"display"	"Luger P08"
+				"weapons"	"weapon_luger"
+			}
+			"50"
+			{
+				"level"		"46"
+				"default"	"0"
+				"display"	"Homemade Shotgun"
+				"weapons"	"weapon_vcshotgun"
+			}
+			"51"
+			{
+				"level"		"47"
+				"default"	"0"
+				"display"	"Dual Type 14 Nambu"
+				"weapons"	"weapon_dual_type14"
+			}
+			"52"
+			{
+				"level"		"48"
+				"default"	"0"
+				"display"	"Dual Makarov"
+				"weapons"	"weapon_dual_pm"
+			}
+			"53"
+			{
+				"level"		"49"
+				"default"	"0"
+				"display"	"Dual PM-63 RAK"
+				"weapons"	"weapon_dual_pm63"
+			}
+			"54"
+			{
+				"level"		"50"
+				"default"	"0"
+				"display"	"Dual Luger P08"
+				"weapons"	"weapon_dual_luger"
+			}
+			"55"
+			{
+				"level"		"51"
+				"default"	"0"
+				"display"	"Dual Ruby"
+				"weapons"	"weapon_dual_ruby"
+			}
+			"56"
+			{
+				"level"		"52"
+				"default"	"0"
+				"display"	"Dual vz. 61 Škorpion"
+				"weapons"	"weapon_dual_vz61e"
+			}
+			"57"
+			{
+				"level"		"53"
+				"default"	"0"
+				"display"	"Dual Walther P38"
+				"weapons"	"weapon_dual_p38"
+			}
+			"58"
+			{
+				"level"		"54"
+				"default"	"0"
+				"display"	"Homemade M1911"
+				"weapons"	"weapon_vcpistol2"
+			}
+			"59"
+			{
+				"level"		"55"
+				"default"	"0"
+				"display"	"Homemade Sten"
+				"weapons"	"weapon_vcsmg"
+			}
+			"60"
+			{
+				"level"		"56"
+				"default"	"0"
+				"display"	"Homemade Pistol"
+				"weapons"	"weapon_vcpistol"
+			}
+		}
+		"Radioman"
+		{
+			"1"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"MAT-49"
+				"weapons"	"weapon_mat49"
+			}
+			"2"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"TT-33"
+				"weapons"	"weapon_tt33"
+			}
+			"3"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"6H2 Bayonet"
+				"weapons"	"weapon_ak47_bayonet"
+			}
+			"4"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"Homemade Grenade"
+				"weapons"	"weapon_vcgrenade"
+			}
+			"5"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"RGD-1 Smoke"
+				"weapons"	"weapon_css"
+			}
+			"6"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"Binoculars"
+				"weapons"	"weapon_binoculars_vc"
+			}
+			"7"
+			{
+				"level"		"2"
+				"default"	"0"
+				"display"	"Fusil Robust Sawed Off"
+				"weapons"	"weapon_robust_sog"
+			}
+			"8"
+			{
+				"level"		"3"
+				"default"	"0"
+				"display"	"PPSh-41"
+				"weapons"	"weapon_ppsh41"
+			}
+			"9"
+			{
+				"level"		"4"
+				"default"	"0"
+				"display"	"Type 14 Nambu"
+				"weapons"	"weapon_type14"
+			}
+			"10"
+			{
+				"level"		"5"
+				"default"	"0"
+				"display"	"StG 44"
+				"weapons"	"weapon_stg44"
+			}
+			"11"
+			{
+				"level"		"6"
+				"default"	"0"
+				"display"	"F1/N60 Rifle Grenade"
+				"weapons"	"weapon_sks_riflegrenade"
+			}
+			"12"
+			{
+				"level"		"7"
+				"default"	"0"
+				"display"	"Fusil Robust"
+				"weapons"	"weapon_robust"
+			}
+			"13"
+			{
+				"level"		"8"
+				"default"	"0"
+				"display"	"Shanxi Type 17"
+				"weapons"	"weapon_type17"
+			}
+			"14"
+			{
+				"level"		"9"
+				"default"	"0"
+				"display"	"ChiCom Shovel"
+				"weapons"	"weapon_shovel_vc"
+			}
+			"15"
+			{
+				"level"		"10"
+				"default"	"0"
+				"display"	"PPS-43"
+				"weapons"	"weapon_pps43"
+			}
+			"16"
+			{
+				"level"		"11"
+				"default"	"0"
+				"display"	"Type 65 Gas Mask"
+				"weapons"	"weapon_gasmask_vc"
+			}
+			"17"
+			{
+				"level"		"12"
+				"default"	"0"
+				"display"	"MP 40"
+				"weapons"	"weapon_mp40"
+			}
+			"18"
+			{
+				"level"		"13"
+				"default"	"0"
+				"display"	"MAS-38"
+				"weapons"	"weapon_mas38"
+			}
+			"19"
+			{
+				"level"		"14"
+				"default"	"0"
+				"display"	"Nagant M1895"
+				"weapons"	"weapon_m1895"
+			}
+			"20"
+			{
+				"level"		"15"
+				"default"	"0"
+				"display"	"vz. 48b/52"
+				"weapons"	"weapon_vz23"
+			}
+			"21"
+			{
+				"level"		"16"
+				"default"	"0"
+				"display"	"Sickle"
+				"weapons"	"weapon_sickle"
+			}
+			"22"
+			{
+				"level"		"17"
+				"default"	"0"
+				"display"	"SKS"
+				"weapons"	"weapon_sks"
+			}
+			"23"
+			{
+				"level"		"18"
+				"default"	"0"
+				"display"	"Type 56-1"
+				"weapons"	"weapon_type56"
+			}
+			"24"
+			{
+				"level"		"19"
+				"default"	"0"
+				"display"	"MAS-M1892"
+				"weapons"	"weapon_lebel"
+			}
+			"25"
+			{
+				"level"		"20"
+				"default"	"0"
+				"display"	"MAT-49 Suppressed"
+				"weapons"	"weapon_mat49_sog"
+			}
+			"26"
+			{
+				"level"		"21"
+				"default"	"0"
+				"display"	"MAT-49K"
+				"weapons"	"weapon_mat49k"
+			}
+			"27"
+			{
+				"level"		"22"
+				"default"	"0"
+				"display"	"Crowbar"
+				"weapons"	"weapon_crowbar"
+			}
+			"28"
+			{
+				"level"		"23"
+				"default"	"0"
+				"display"	"M56"
+				"weapons"	"weapon_m56"
+			}
+			"29"
+			{
+				"level"		"24"
+				"default"	"0"
+				"display"	"Mauser C96"
+				"weapons"	"weapon_c96"
+			}
+			"30"
+			{
+				"level"		"25"
+				"default"	"0"
+				"display"	"APS"
+				"weapons"	"weapon_aps"
+			}
+			"31"
+			{
+				"level"		"26"
+				"default"	"0"
+				"display"	"vz. 61 Škorpion"
+				"weapons"	"weapon_vz61e"
+			}
+			"32"
+			{
+				"level"		"27"
+				"default"	"0"
+				"display"	"Ruby"
+				"weapons"	"weapon_ruby"
+			}
+			"33"
+			{
+				"level"		"28"
+				"default"	"0"
+				"display"	"K-50M"
+				"weapons"	"weapon_k50m"
+			}
+			"34"
+			{
+				"level"		"29"
+				"default"	"0"
+				"display"	"MAS-35SM1"
+				"weapons"	"weapon_mle1935"
+			}
+			"35"
+			{
+				"level"		"30"
+				"default"	"0"
+				"display"	"vz. 61 Suppressed"
+				"weapons"	"weapon_vz61e_sog"
+			}
+			"36"
+			{
+				"level"		"31"
+				"default"	"0"
+				"display"	"AMD-65"
+				"weapons"	"weapon_amd65"
+			}
+			"37"
+			{
+				"level"		"32"
+				"default"	"0"
+				"display"	"Walther P38"
+				"weapons"	"weapon_p38"
+			}
+			"38"
+			{
+				"level"		"33"
+				"default"	"0"
+				"display"	"PM-63 RAK"
+				"weapons"	"weapon_pm63"
+			}
+			"39"
+			{
+				"level"		"34"
+				"default"	"0"
+				"display"	"Makarov"
+				"weapons"	"weapon_pm"
+			}
+			"40"
+			{
+				"level"		"35"
+				"default"	"0"
+				"display"	"Type 64"
+				"weapons"	"weapon_type64"
+			}
+			"41"
+			{
+				"level"		"36"
+				"default"	"0"
+				"display"	"Dual Luger P08"
+				"weapons"	"weapon_dual_luger"
+			}
+			"42"
+			{
+				"level"		"37"
+				"default"	"0"
+				"display"	"Mauser C96 (Stocked)"
+				"weapons"	"weapon_c96_stock"
+			}
+			"43"
+			{
+				"level"		"38"
+				"default"	"0"
+				"display"	"Dual Ruby"
+				"weapons"	"weapon_dual_ruby"
+			}
+			"44"
+			{
+				"level"		"39"
+				"default"	"0"
+				"display"	"Dual Fusil Robust"
+				"weapons"	"weapon_dual_robust"
+			}
+			"45"
+			{
+				"level"		"40"
+				"default"	"0"
+				"display"	"Dual MAS-M1892"
+				"weapons"	"weapon_dual_lebel"
+			}
+			"46"
+			{
+				"level"		"41"
+				"default"	"0"
+				"display"	"Dual vz. 61 Škorpion"
+				"weapons"	"weapon_dual_vz61e"
+			}
+			"47"
+			{
+				"level"		"42"
+				"default"	"0"
+				"display"	"Dual Nagant M1895"
+				"weapons"	"weapon_dual_m1895"
+			}
+			"48"
+			{
+				"level"		"43"
+				"default"	"0"
+				"display"	"Dual Walther P38"
+				"weapons"	"weapon_dual_p38"
+			}
+			"49"
+			{
+				"level"		"44"
+				"default"	"0"
+				"display"	"Dual vz. 48b/52"
+				"weapons"	"weapon_dual_vz23"
+			}
+			"50"
+			{
+				"level"		"45"
+				"default"	"0"
+				"display"	"Homemade M1911"
+				"weapons"	"weapon_vcpistol2"
+			}
+			"51"
+			{
+				"level"		"46"
+				"default"	"0"
+				"display"	"Dual APS"
+				"weapons"	"weapon_dual_aps"
+			}
+			"52"
+			{
+				"level"		"47"
+				"default"	"0"
+				"display"	"Homemade Pistol"
+				"weapons"	"weapon_vcpistol"
+			}
+			"53"
+			{
+				"level"		"48"
+				"default"	"0"
+				"display"	"Dual vz. 61 Suppressed"
+				"weapons"	"weapon_dual_vz61e_sog"
+			}
+			"54"
+			{
+				"level"		"49"
+				"default"	"0"
+				"display"	"Luger P08"
+				"weapons"	"weapon_luger"
+			}
+			"55"
+			{
+				"level"		"50"
+				"default"	"0"
+				"display"	"Homemade Shotgun"
+				"weapons"	"weapon_vcshotgun"
+			}
+			"56"
+			{
+				"level"		"51"
+				"default"	"0"
+				"display"	"Dual Type 14 Nambu"
+				"weapons"	"weapon_dual_type14"
+			}
+			"57"
+			{
+				"level"		"52"
+				"default"	"0"
+				"display"	"Dual Makarov"
+				"weapons"	"weapon_dual_pm"
+			}
+			"58"
+			{
+				"level"		"53"
+				"default"	"0"
+				"display"	"Dual PM-63 RAK"
+				"weapons"	"weapon_dual_pm63"
+			}
+			"59"
+			{
+				"level"		"54"
+				"default"	"0"
+				"display"	"Dual TT-33"
+				"weapons"	"weapon_dual_tt33"
+			}
+			"60"
+			{
+				"level"		"55"
+				"default"	"0"
+				"display"	"Homemade Carbine"
+				"weapons"	"weapon_vccarbine"
+			}
+			"61"
+			{
+				"level"		"56"
+				"default"	"0"
+				"display"	"Dual MAS-35SM1"
+				"weapons"	"weapon_dual_mle1935"
+			}
+			"62"
+			{
+				"level"		"57"
+				"default"	"0"
+				"display"	"Homemade Sten"
+				"weapons"	"weapon_vcsmg"
+			}
+			"63"
+			{
+				"level"		"58"
+				"default"	"0"
+				"display"	"Dual Homemade M1911"
+				"weapons"	"weapon_dual_vcpistol2"
+			}
+		}
+		"Gunner"
+		{
+			"1"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"RPD"
+				"weapons"	"weapon_rpd"
+			}
+			"2"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"TT-33"
+				"weapons"	"weapon_tt33"
+			}
+			"3"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"6H2 Bayonet"
+				"weapons"	"weapon_ak47_bayonet"
+			}
+			"4"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"RGD-5 Frag Grenade"
+				"weapons"	"weapon_rgd5"
+			}
+			"5"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"RGD-1 Smoke"
+				"weapons"	"weapon_css"
+			}
+			"6"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"Ammunition Box"
+				"weapons"	"weapon_ammobox_vc"
+			}
+			"7"
+			{
+				"level"		"2"
+				"default"	"0"
+				"display"	"FM 24/29"
+				"weapons"	"weapon_fm24"
+			}
+			"8"
+			{
+				"level"		"3"
+				"default"	"0"
+				"display"	"MAS-M1892"
+				"weapons"	"weapon_lebel"
+			}
+			"9"
+			{
+				"level"		"4"
+				"default"	"0"
+				"display"	"DP-28"
+				"weapons"	"weapon_dp28"
+			}
+			"10"
+			{
+				"level"		"5"
+				"default"	"0"
+				"display"	"ChiCom Frag Grenade"
+				"weapons"	"weapon_csg"
+			}
+			"11"
+			{
+				"level"		"6"
+				"default"	"0"
+				"display"	"Crowbar"
+				"weapons"	"weapon_crowbar"
+			}
+			"12"
+			{
+				"level"		"7"
+				"default"	"0"
+				"display"	"Bren"
+				"weapons"	"weapon_bren"
+			}
+			"13"
+			{
+				"level"		"8"
+				"default"	"0"
+				"display"	"Type 65 Gas Mask"
+				"weapons"	"weapon_gasmask_vc"
+			}
+			"14"
+			{
+				"level"		"9"
+				"default"	"0"
+				"display"	"MG 34"
+				"weapons"	"weapon_mg43"
+			}
+			"15"
+			{
+				"level"		"10"
+				"default"	"0"
+				"display"	"Nagant M1895"
+				"weapons"	"weapon_m1895"
+			}
+			"16"
+			{
+				"level"		"11"
+				"default"	"0"
+				"display"	"Type 67 HE Grenade"
+				"weapons"	"weapon_csg2"
+			}
+			"17"
+			{
+				"level"		"12"
+				"default"	"0"
+				"display"	"RP-46"
+				"weapons"	"weapon_rp46"
+			}
+			"18"
+			{
+				"level"		"13"
+				"default"	"0"
+				"display"	"ChiCom Shovel"
+				"weapons"	"weapon_shovel_vc"
+			}
+			"19"
+			{
+				"level"		"14"
+				"default"	"0"
+				"display"	"Type 14 Nambu"
+				"weapons"	"weapon_type14"
+			}
+			"20"
+			{
+				"level"		"15"
+				"default"	"0"
+				"display"	"PK"
+				"weapons"	"weapon_pk"
+			}
+			"21"
+			{
+				"level"		"16"
+				"default"	"0"
+				"display"	"Sickle"
+				"weapons"	"weapon_sickle"
+			}
+			"22"
+			{
+				"level"		"17"
+				"default"	"0"
+				"display"	"Mauser C96"
+				"weapons"	"weapon_c96"
+			}
+			"23"
+			{
+				"level"		"18"
+				"default"	"0"
+				"display"	"PK Belt"
+				"weapons"	"weapon_pkm"
+			}
+			"24"
+			{
+				"level"		"19"
+				"default"	"0"
+				"display"	"Walther P38"
+				"weapons"	"weapon_p38"
+			}
+			"25"
+			{
+				"level"		"20"
+				"default"	"0"
+				"display"	"RPK"
+				"weapons"	"weapon_rpk"
+			}
+			"26"
+			{
+				"level"		"21"
+				"default"	"0"
+				"display"	"Makarov"
+				"weapons"	"weapon_pm"
+			}
+			"27"
+			{
+				"level"		"22"
+				"default"	"0"
+				"display"	"Ruby"
+				"weapons"	"weapon_ruby"
+			}
+			"28"
+			{
+				"level"		"23"
+				"default"	"0"
+				"display"	"TUL-1"
+				"weapons"	"weapon_tul1"
+			}
+			"29"
+			{
+				"level"		"24"
+				"default"	"0"
+				"display"	"MAS-35SM1"
+				"weapons"	"weapon_mle1935"
+			}
+			"30"
+			{
+				"level"		"25"
+				"default"	"0"
+				"display"	"Dual MAS-M1892"
+				"weapons"	"weapon_dual_lebel"
+			}
+			"31"
+			{
+				"level"		"26"
+				"default"	"0"
+				"display"	"Dual Nagant M1895"
+				"weapons"	"weapon_dual_m1895"
+			}
+			"32"
+			{
+				"level"		"27"
+				"default"	"0"
+				"display"	"Dual Luger P08"
+				"weapons"	"weapon_dual_luger"
+			}
+			"33"
+			{
+				"level"		"28"
+				"default"	"0"
+				"display"	"Luger P08"
+				"weapons"	"weapon_luger"
+			}
+			"34"
+			{
+				"level"		"29"
+				"default"	"0"
+				"display"	"Dual Ruby"
+				"weapons"	"weapon_dual_ruby"
+			}
+			"35"
+			{
+				"level"		"30"
+				"default"	"0"
+				"display"	"Dual Type 14 Nambu"
+				"weapons"	"weapon_dual_type14"
+			}
+			"36"
+			{
+				"level"		"31"
+				"default"	"0"
+				"display"	"MG 34 Double Drum"
+				"weapons"	"weapon_mg43d"
+			}
+			"37"
+			{
+				"level"		"32"
+				"default"	"0"
+				"display"	"Dual TT-33"
+				"weapons"	"weapon_dual_tt33"
+			}
+			"38"
+			{
+				"level"		"33"
+				"default"	"0"
+				"display"	"Dual MAS-35SM1"
+				"weapons"	"weapon_dual_mle1935"
+			}
+			"39"
+			{
+				"level"		"34"
+				"default"	"0"
+				"display"	"Dual Makarov"
+				"weapons"	"weapon_dual_pm"
+			}
+			"40"
+			{
+				"level"		"35"
+				"default"	"0"
+				"display"	"Dual Homemade M1911"
+				"weapons"	"weapon_dual_vcpistol2"
+			}
+			"41"
+			{
+				"level"		"36"
+				"default"	"0"
+				"display"	"Homemade M1911"
+				"weapons"	"weapon_vcpistol2"
+			}
+			"42"
+			{
+				"level"		"37"
+				"default"	"0"
+				"display"	"Dual Walther P38"
+				"weapons"	"weapon_dual_p38"
+			}
+			"43"
+			{
+				"level"		"38"
+				"default"	"0"
+				"display"	"Homemade Pistol"
+				"weapons"	"weapon_vcpistol"
+			}
+		}
+		"Sniper"
+		{
+			"1"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"SVD"
+				"weapons"	"weapon_svd"
+			}
+			"2"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"Type 64"
+				"weapons"	"weapon_type64p"
+			}
+			"3"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"6H2 Bayonet"
+				"weapons"	"weapon_ak47_bayonet"
+			}
+			"4"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"RGD-5 Frag Grenade"
+				"weapons"	"weapon_rgd5"
+			}
+			"5"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"RGD-1 Smoke"
+				"weapons"	"weapon_css"
+			}
+			"6"
+			{
+				"level"		"1"
+				"default"	"1"
+				"display"	"Type 97 Flaregun"
+				"weapons"	"weapon_type97"
+			}
+			"7"
+			{
+				"level"		"2"
+				"default"	"0"
+				"display"	"Mosin-Nagant M91/30"
+				"weapons"	"weapon_m91"
+			}
+			"8"
+			{
+				"level"		"3"
+				"default"	"0"
+				"display"	"PB"
+				"weapons"	"weapon_pb"
+			}
+			"9"
+			{
+				"level"		"4"
+				"default"	"0"
+				"display"	"Mosin-Nagant M91/30 PU"
+				"weapons"	"weapon_m38s"
+			}
+			"10"
+			{
+				"level"		"5"
+				"default"	"0"
+				"display"	"Type 67 HE Grenade"
+				"weapons"	"weapon_csg2"
+			}
+			"11"
+			{
+				"level"		"6"
+				"default"	"0"
+				"display"	"Type 30 Bayonet"
+				"weapons"	"weapon_type30_bayonet"
+			}
+			"12"
+			{
+				"level"		"7"
+				"default"	"0"
+				"display"	"Karabiner 98k ZF39"
+				"weapons"	"weapon_kar98k_s"
+			}
+			"13"
+			{
+				"level"		"8"
+				"default"	"0"
+				"display"	"Type 65 Gas Mask"
+				"weapons"	"weapon_gasmask_vc"
+			}
+			"14"
+			{
+				"level"		"9"
+				"default"	"0"
+				"display"	"Type 67"
+				"weapons"	"weapon_type67"
+			}
+			"15"
+			{
+				"level"		"10"
+				"default"	"0"
+				"display"	"MAS-36/51"
+				"weapons"	"weapon_mas36"
+			}
+			"16"
+			{
+				"level"		"11"
+				"default"	"0"
+				"display"	"ChiCom Frag Grenade"
+				"weapons"	"weapon_csg"
+			}
+			"17"
+			{
+				"level"		"12"
+				"default"	"0"
+				"display"	"Sickle"
+				"weapons"	"weapon_sickle"
+			}
+			"18"
+			{
+				"level"		"13"
+				"default"	"0"
+				"display"	"SVT-40 PU"
+				"weapons"	"weapon_svt40s"
+			}
+			"19"
+			{
+				"level"		"14"
+				"default"	"0"
+				"display"	"F1/N60 Rifle Grenade"
+				"weapons"	"weapon_kar98k_riflegrenade;weapon_m38_riflegrenade;weapon_m91_riflegrenade;weapon_mas36_riflegrenade"
+			}
+			"20"
+			{
+				"level"		"15"
+				"default"	"0"
+				"display"	"ChiCom Shovel"
+				"weapons"	"weapon_shovel_vc"
+			}
+			"21"
+			{
+				"level"		"16"
+				"default"	"0"
+				"display"	"MAS-49 APX L806"
+				"weapons"	"weapon_mas49s"
+			}
+			"22"
+			{
+				"level"		"17"
+				"default"	"0"
+				"display"	"Crowbar"
+				"weapons"	"weapon_crowbar"
+			}
+			"23"
+			{
+				"level"		"18"
+				"default"	"0"
+				"display"	"Karabiner 98k"
+				"weapons"	"weapon_kar98k"
+			}
+			"24"
+			{
+				"level"		"19"
+				"default"	"0"
+				"display"	"Dual Type 64"
+				"weapons"	"weapon_dual_type64p"
+			}
+			"25"
+			{
+				"level"		"20"
+				"default"	"0"
+				"display"	"Mosin-Nagant M38"
+				"weapons"	"weapon_m38"
+			}
+			"26"
+			{
+				"level"		"21"
+				"default"	"0"
+				"display"	"Dual PB"
+				"weapons"	"weapon_dual_pb"
+			}
+			"27"
+			{
+				"level"		"22"
+				"default"	"0"
+				"display"	"Montagnard Crossbow"
+				"weapons"	"weapon_crossbow"
+			}
+		}
+	}
+}

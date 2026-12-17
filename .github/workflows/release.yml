@@ -1,0 +1,89 @@
+name: Build and release
+
+# Compiles progression.sp with the SourceMod compiler and attaches a
+# drop-in zip to the GitHub Release. Building in CI guarantees the
+# published .smx matches the tagged source.
+
+on:
+  push:
+    tags:
+      - 'v*'
+  pull_request:
+    paths:
+      - 'addons/sourcemod/scripting/**'
+      - '.github/workflows/release.yml'
+  workflow_dispatch:
+
+# Required so the release step can create a release and upload assets.
+# New repositories default GITHUB_TOKEN to read-only; without this the
+# compile succeeds and the publish step fails with 403.
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up SourcePawn compiler
+        uses: rumblefrog/setup-sp@master
+        with:
+          version: '1.13.x'
+
+      - name: Compile
+        run: |
+          mkdir -p build/addons/sourcemod/plugins
+          spcomp -v2 -E \
+            -i addons/sourcemod/scripting \
+            -o build/addons/sourcemod/plugins/progression.smx \
+            addons/sourcemod/scripting/progression.sp
+
+      - name: Verify the build
+        run: |
+          test -s build/addons/sourcemod/plugins/progression.smx
+          echo "Built: $(stat -c%s build/addons/sourcemod/plugins/progression.smx) bytes"
+
+      - name: Check catalogs are present and non-empty
+        run: |
+          for f in catalog_progression catalog_wearables catalog_defaults \
+                   catalog_cosmetic_map catalog_weapon_attrs; do
+            p="addons/sourcemod/configs/vietnam_progression/$f.txt"
+            test -s "$p" || { echo "missing or empty: $p"; exit 1; }
+            echo "ok: $p"
+          done
+
+      - name: Assemble the drop-in package
+        if: startsWith(github.ref, 'refs/tags/')
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          OUT="Tour_of_Duty_${VERSION}"
+          mkdir -p "dist/$OUT"
+          cp -r build/addons "dist/$OUT/"
+          mkdir -p "dist/$OUT/addons/sourcemod/configs"
+          cp -r addons/sourcemod/configs/vietnam_progression \
+                "dist/$OUT/addons/sourcemod/configs/"
+          cp README.md LICENSE CHANGELOG.md "dist/$OUT/"
+          cp -r docs "dist/$OUT/" 2>/dev/null || true
+          mkdir -p "dist/$OUT/cfg/sourcemod"
+          cp cfg/sourcemod/plugin_progression.cfg.example "dist/$OUT/cfg/sourcemod/"
+          cd dist && zip -rq "$OUT.zip" "$OUT"
+          echo "Package contents:"
+          unzip -l "$OUT.zip"
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: progression-smx
+          path: build/addons/sourcemod/plugins/progression.smx
+
+      - name: Publish release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/*.zip
+            build/addons/sourcemod/plugins/progression.smx
+          generate_release_notes: true

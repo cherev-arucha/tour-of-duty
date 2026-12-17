@@ -1,0 +1,13 @@
+Team,Class,Primary,Secondary,Melee_Bayonet,Grenade,Smoke,Equipment,Launcher
+US,Assault,M16A1,M1911A1,M7 Bayonet,M26 Frag Grenade,M18 Smoke,,
+US,Medic,M1A1 Carbine Para,M1911A1,M7 Bayonet,M26 Frag Grenade,M18 Smoke,Medical Kit,
+US,Engineer,M3A1 Grease Gun,M1911A1,M7 Bayonet,,M18 Smoke,,M72 LAW
+US,Gunner,M60,M1911A1,M7 Bayonet,M26 Frag Grenade,M18 Smoke,Ammunition Box,
+US,Radioman,M1A1 Carbine Para,M1911A1,M7 Bayonet,V-40 Mini Grenade,M18 Smoke,Binoculars,
+US,Sniper,M40,Mk22 Mod 0 Hush Puppy,M7 Bayonet,M26 Frag Grenade,M18 Smoke,M8 Flaregun,
+VC,Assault,AK-47,TT-33,6H2 Bayonet,RGD-5 Frag Grenade,RGD-1 Smoke,,
+VC,Medic,MAT-49,TT-33,6H2 Bayonet,RGD-5 Frag Grenade,RGD-1 Smoke,Medical Kit,
+VC,Engineer,MAT-49,TT-33,6H2 Bayonet,,RGD-1 Smoke,,RPG-7
+VC,Gunner,RPD,TT-33,6H2 Bayonet,RGD-5 Frag Grenade,RGD-1 Smoke,Ammunition Box,
+VC,Radioman,MAT-49,TT-33,6H2 Bayonet,Homemade Grenade,RGD-1 Smoke,Binoculars,
+VC,Sniper,SVD,Type 64,6H2 Bayonet,RGD-5 Frag Grenade,RGD-1 Smoke,Type 97 Flaregun,

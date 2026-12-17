@@ -1,0 +1,113 @@
+"defaults"
+{
+	"US"
+	{
+		"Assault"
+		{
+			"primary"	"M16A1"
+			"secondary"	"M1911A1"
+			"melee"		"M7 Bayonet"
+			"grenade"	"M26 Frag Grenade"
+			"smoke"		"M18 Smoke"
+		}
+		"Medic"
+		{
+			"primary"	"M1A1 Carbine Para"
+			"secondary"	"M1911A1"
+			"melee"		"M7 Bayonet"
+			"grenade"	"M26 Frag Grenade"
+			"smoke"		"M18 Smoke"
+			"equipment"	"Medical Kit"
+		}
+		"Engineer"
+		{
+			"primary"	"M3A1 Grease Gun"
+			"secondary"	"M1911A1"
+			"melee"		"M7 Bayonet"
+			"smoke"		"M18 Smoke"
+			"launcher"	"M72 LAW"
+		}
+		"Radioman"
+		{
+			"primary"	"M1A1 Carbine Para"
+			"secondary"	"M1911A1"
+			"melee"		"M7 Bayonet"
+			"grenade"	"V-40 Mini Grenade"
+			"smoke"		"M18 Smoke"
+			"equipment"	"Binoculars"
+		}
+		"Gunner"
+		{
+			"primary"	"M60"
+			"secondary"	"M1911A1"
+			"melee"		"M7 Bayonet"
+			"grenade"	"M26 Frag Grenade"
+			"smoke"		"M18 Smoke"
+			"equipment"	"Ammunition Box"
+		}
+		"Sniper"
+		{
+			"primary"	"M40"
+			"secondary"	"Mk22 Mod 0 Hush Puppy"
+			"melee"		"M7 Bayonet"
+			"grenade"	"M26 Frag Grenade"
+			"smoke"		"M18 Smoke"
+			"equipment"	"M8 Flaregun"
+		}
+	}
+	"VC"
+	{
+		"Assault"
+		{
+			"primary"	"AK-47"
+			"secondary"	"TT-33"
+			"melee"		"6H2 Bayonet"
+			"grenade"	"RGD-5 Frag Grenade"
+			"smoke"		"RGD-1 Smoke"
+		}
+		"Medic"
+		{
+			"primary"	"MAT-49"
+			"secondary"	"TT-33"
+			"melee"		"6H2 Bayonet"
+			"grenade"	"RGD-5 Frag Grenade"
+			"smoke"		"RGD-1 Smoke"
+			"equipment"	"Medical Kit"
+		}
+		"Engineer"
+		{
+			"primary"	"MAT-49"
+			"secondary"	"TT-33"
+			"melee"		"6H2 Bayonet"
+			"smoke"		"RGD-1 Smoke"
+			"launcher"	"RPG-7"
+		}
+		"Radioman"
+		{
+			"primary"	"MAT-49"
+			"secondary"	"TT-33"
+			"melee"		"6H2 Bayonet"
+			"grenade"	"Homemade Grenade"
+			"smoke"		"RGD-1 Smoke"
+			"equipment"	"Binoculars"
+		}
+		"Gunner"
+		{
+			"primary"	"RPD"
+			"secondary"	"TT-33"
+			"melee"		"6H2 Bayonet"
+			"grenade"	"RGD-5 Frag Grenade"
+			"smoke"		"RGD-1 Smoke"
+			"equipment"	"Ammunition Box"
+		}
+		"Sniper"
+		{
+			"primary"	"SVD"
+			"secondary"	"Type 64"
+			"melee"		"6H2 Bayonet"
+			"grenade"	"RGD-5 Frag Grenade"
+			"smoke"		"RGD-1 Smoke"
+			"equipment"	"Type 97 Flaregun"
+		}
+	}
+}

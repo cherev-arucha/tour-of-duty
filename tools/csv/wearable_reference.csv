@@ -1,0 +1,97 @@
+Item_ID,Display_Name,Team,Category,Model_Path,Nation_Restriction,Accessory_Options,Special,Notes
+hat_Bandana1,Headband,US,Hat,models\player\hats\hat_bandana1.mdl,Unrestricted (all),,FALSE,
+hat_Bandana2,Bandana,US,Hat,models\player\hats\hat_bandana2.mdl,Unrestricted (all),,FALSE,
+hat_Boonie,Boonie Hat,US,Hat,models\player\hats\hat_boonie.mdl,Unrestricted (all),,FALSE,
+hat_boonie_rl,Boonie Hat (Right & Left Fold),US,Hat,models\player\hats\hat_boonie_rl.mdl,Unrestricted (all),,FALSE,
+hat_boonie_r,Boonie Hat (Right Fold),US,Hat,models\player\hats\hat_boonie_r.mdl,Unrestricted (all),,FALSE,
+hat_boonie_fb,Boonie Hat (Front & Back Fold),US,Hat,models\player\hats\hat_boonie_fb.mdl,Unrestricted (all),,FALSE,
+hat_boonie_l,Boonie Hat (Left Fold),US,Hat,models\player\hats\hat_boonie_l.mdl,Unrestricted (all),,FALSE,
+hat_cap,Cap Hat,US,Hat,models\player\hats\hat_cap.mdl,Unrestricted (all),,FALSE,
+hat_patrol,Patrol Cap,US,Hat,models\player\hats\hat_patrol.mdl,Unrestricted (all),,FALSE,
+hat_Giggle,Giggle Hat,US,Hat,models\player\hats\hat_giggle.mdl,ANZAC,,FALSE,
+hat_helmetus,US M1 Helmet (Mitchell Green),US,Hat,models\player\hats\hat_helmetuscovered.mdl,"US Army, US Army (alt)","none, cig, card, bullet, goggles, repellent",FALSE,
+hat_helmetus_born,US M1 Helmet (Born to Kill),US,Hat,models\player\hats\hat_helmetuscovered.mdl,"US Army, US Army (alt)","none, cig, card, bullet, goggles, repellent",FALSE,
+hat_helmetus_love,US M1 Helmet (Make Love Not War),US,Hat,models\player\hats\hat_helmetuscovered.mdl,"US Army, US Army (alt)","none, cig, card, bullet, goggles, repellent",FALSE,
+hat_helmetus_peace,US M1 Helmet (Peace),US,Hat,models\player\hats\hat_helmetuscovered.mdl,"US Army, US Army (alt)","none, cig, card, bullet, goggles, repellent",FALSE,
+hat_helmetus_war,US M1 Helmet (War is Hell),US,Hat,models\player\hats\hat_helmetuscovered.mdl,"US Army, US Army (alt)","none, cig, card, bullet, goggles, repellent",FALSE,
+hat_helmetus_cloud,US M1 Helmet (Mitchell Cloud),US,Hat,models\player\hats\hat_helmetuscovered.mdl,"US Army, US Army (alt)","none, cig, card, bullet, goggles, repellent",FALSE,
+hat_helmetus_mp,US M1 Helmet (Military Police),US,Hat,models\player\hats\hat_helmetus.mdl,"US Army, US Army (alt)",,FALSE,
+hat_helmetus_qc,ARVN M1 Helmet (Military Police) ,US,Hat,models\player\hats\hat_helmetus.mdl,ARVN,,FALSE,
+hat_helmetarvn,ARVN M1 Ranger Helmet (Yellow Paint),US,Hat,models\player\hats\hat_helmetus.mdl,ARVN,,FALSE,
+hat_helmetarvn_ranger2,ARVN M1 Helmet (Ranger Green),US,Hat,models\player\hats\hat_helmetus.mdl,ARVN,,FALSE,
+hat_helmetarvn_ranger3,ARVN M1 Helmet (Ranger Blue Paint),US,Hat,models\player\hats\hat_helmetus.mdl,ARVN,,FALSE,
+hat_helmetarvn_green,ARVN M1 Helmet (Metal Green),US,Hat,models\player\hats\hat_helmetus.mdl,ARVN,,FALSE,
+hat_helmetarvn_black,ARVN M1 Helmet (Metal Black),US,Hat,models\player\hats\hat_helmetus.mdl,ARVN,,FALSE,
+hat_helmetarvn_greennet,ARVN M1 Helmet (Net),US,Hat,models\player\hats\hat_helmetus_net.mdl,ARVN,"none, cig, card, bullet, goggles, repellent",FALSE,
+hat_Berret,Beret,US,Hat,models\player\hats\hat_berret.mdl,Unrestricted (all),,FALSE,
+hat_Berret_green,Green Beret,US,Hat,models\player\hats\hat_berret.mdl,Unrestricted (all),,FALSE,
+hat_Berret_green2,Green Beret (5th SFG),US,Hat,models\player\hats\hat_berret.mdl,"US Army, US Army (alt)",,FALSE,
+hat_Berret_green3,Green Beret (1st SFG),US,Hat,models\player\hats\hat_berret.mdl,"US Army, US Army (alt)",,FALSE,
+hat_Berret_green4,Green Beret (3rd SFG),US,Hat,models\player\hats\hat_berret.mdl,"US Army, US Army (alt)",,FALSE,
+hat_Berret_green5,Green Beret (7th SFG),US,Hat,models\player\hats\hat_berret.mdl,"US Army, US Army (alt)",,FALSE,
+hat_Berret_red,Red Beret,US,Hat,models\player\hats\hat_berret.mdl,Unrestricted (all),,FALSE,
+hat_Berret_arvn2,ARVN Beret (Airborne Red),US,Hat,models\player\hats\hat_berret.mdl,ARVN,,FALSE,
+hat_Berret_arvn8,ARVN Beret (Airborne Green),US,Hat,models\player\hats\hat_berret.mdl,ARVN,,FALSE,
+hat_Berret_arvn7,ARVN Beret (Ranger),US,Hat,models\player\hats\hat_berret.mdl,ARVN,,FALSE,
+hat_Berret_arvn4,ARVN Beret (National Police),US,Hat,models\player\hats\hat_berret.mdl,ARVN,,FALSE,
+hat_Berret_arvn5,ARVN Beret (Infantry Black),US,Hat,models\player\hats\hat_berret.mdl,ARVN,,FALSE,
+hat_Berret_arvn6,ARVN Beret (Infantry Khaki),US,Hat,models\player\hats\hat_berret.mdl,ARVN,,FALSE,
+hat_Berret_arvn9,ARVN Beret (Marines),US,Hat,models\player\hats\hat_berret.mdl,ARVN,,FALSE,
+hat_Berret_anzac3,ANZAC Beret (AATTV),US,Hat,models\player\hats\hat_berret_aattv.mdl,ANZAC,,FALSE,
+hat_Berret_anzac4,ANZAC Beret (Australian Infantry),US,Hat,models\player\hats\hat_berret_australian_royal.mdl,ANZAC,,FALSE,
+hat_Berret_anzac5,ANZAC Beret (New Zealand Infantry),US,Hat,models\player\hats\hat_berret_new_zealand_royal.mdl,ANZAC,,FALSE,
+hat_Berret_anzac1,ANZAC Beret (SASR),US,Hat,models\player\hats\hat_berret.mdl,ANZAC,,FALSE,
+hat_Berret_anzac2,ANZAC Beret (NZSASR),US,Hat,models\player\hats\hat_berret.mdl,ANZAC,,FALSE,
+hat_slouch_light_brown,Slouch Hat (Brown),US,Hat,models\player\hats\hat_slouch.mdl,ANZAC,badge_anzac,FALSE,
+hat_slouch_green,Slouch Hat (Green),US,Hat,models\player\hats\hat_slouch.mdl,ANZAC,badge_anzac,FALSE,
+hat_slouch_flat_light_brown,Flat Slouch Hat (Brown),US,Hat,models\player\hats\hat_slouch_flat.mdl,ANZAC,,FALSE,
+hat_slouch_flat_green,Flat Slouch Hat (Green),US,Hat,models\player\hats\hat_slouch_flat.mdl,ANZAC,,FALSE,
+hat_drill1,Campaign Hat (Brown),US,Hat,models\player\hats\hat_drillsergant.mdl,"US Army, US Army (alt)",,FALSE,
+hat_drill2,Campaign Hat (Green),US,Hat,models\player\hats\hat_drillsergant.mdl,"US Army, US Army (alt)",,FALSE,
+hat_Bandana1,Headband,VC,Hat,models\player\hats\hat_bandana1.mdl,Unrestricted (all),,FALSE,
+hat_bandana_scarf,Scarf,VC,Hat,models\player\hats\hat_bandana_scarf.mdl,Unrestricted (all),,FALSE,
+hat_commie,ChiCom Cap,VC,Hat,models\player\hats\hat_commie.mdl,Unrestricted (all),"none, badge_nva, badge_vc, badge_star",FALSE,
+hat_vc,NLF Hat,VC,Hat,models\player\hats\hat_vc.mdl,Unrestricted (all),"none, badge_nva, badge_vc, badge_star",FALSE,
+hat_vc2,NLF Peak Cap,VC,Hat,models\player\hats\hat_vc2.mdl,Unrestricted (all),"none, badge_nva, badge_vc, badge_star",FALSE,
+hat_coolie,Coolie Hat,VC,Hat,models\player\hats\hat_coolie.mdl,Unrestricted (all),,FALSE,
+hat_coolie2,Conical Hat,VC,Hat,models\player\hats\hat_coolie2.mdl,Unrestricted (all),"none, badge_star",FALSE,
+hat_brp,NLF Helmet (Net),VC,Hat,models\player\hats\hat_brp.mdl,Unrestricted (all),,FALSE,
+hat_brp2,NLF Helmet,VC,Hat,models\player\hats\hat_brp.mdl,Unrestricted (all),,FALSE,
+hat_nva1,PAVN Pith Helmet,VC,Hat,models\player\hats\hat_nva1.mdl,Unrestricted (all),"none, badge_nva, badge_vc, badge_star",FALSE,
+hat_nva5,PAVN Pith Helmet (Net),VC,Hat,models\player\hats\hat_nva5.mdl,Unrestricted (all),"none, badge_nva, badge_vc, badge_star",FALSE,
+hat_nva2,NVA M56 Helmet,VC,Hat,models\player\hats\hat_nva2.mdl,Unrestricted (all),,FALSE,
+hat_nva3_1,USSR SSh-68 Helmet,VC,Hat,models\player\hats\hat_nva3.mdl,Unrestricted (all),,FALSE,
+hat_nva3_2,USSR SSh-68 Helmet (Red Star),VC,Hat,models\player\hats\hat_nva3.mdl,Unrestricted (all),,FALSE,
+hat_nva3_3,USSR SSh-68 Helmet (NLF Star),VC,Hat,models\player\hats\hat_nva3.mdl,Unrestricted (all),,FALSE,
+hat_nva3_4,USSR SSh-68 Helmet (PAVN Star),VC,Hat,models\player\hats\hat_nva3.mdl,Unrestricted (all),,FALSE,
+hat_nva3_5,USSR SSh-68 Helmet (Net),VC,Hat,models\player\hats\hat_nva4.mdl,Unrestricted (all),,FALSE,
+green_us,ERDL Lowland,US,Camouflage,,"US Army, US Army (alt), ANZAC",,FALSE,skin index=0
+greenhigh_us,ERDL Highland,US,Camouflage,,"US Army, US Army (alt), ANZAC",,FALSE,skin index=4
+jungle_us,US Army Green,US,Camouflage,,Unrestricted (all),,FALSE,skin index=1
+tiger_us,Tigerstripe,US,Camouflage,,Unrestricted (all),,FALSE,skin index=2
+beogam_us,Duckhunter,US,Camouflage,,Unrestricted (all),,FALSE,skin index=3
+sog_camo_us,SOG,US,Camouflage,,Unrestricted (all),,FALSE,skin index=7
+erdl_arvn,ARVN ERDL,US,Camouflage,,ARVN,,FALSE,skin index=5
+police_arvn,ARVN National Police,US,Camouflage,,ARVN,,FALSE,skin index=6
+starbust_arvn,ARVN Starburst,US,Camouflage,,ARVN,,FALSE,skin index=8
+green_vc,PAVN Green,VC,Camouflage,,Unrestricted (all),,FALSE,skin index=0
+jungle_vc,NLF Brown,VC,Camouflage,,Unrestricted (all),,FALSE,skin index=1
+tiger_vc,NLF Black,VC,Camouflage,,Unrestricted (all),,FALSE,skin index=2
+color_vc,Civilian,VC,Camouflage,,Unrestricted (all),,FALSE,color flag=1; skin index=3
+parachute_vc,Parachute,VC,Camouflage,,Unrestricted (all),,FALSE,skin index=4
+glasses_normal,Glasses,US,Glasses,models\player\glasses\glasses_us.mdl,Unrestricted (all),,FALSE,
+sunglasses,Sun Glasses,US,Glasses,models\player\glasses\glasses_us.mdl,Unrestricted (all),,FALSE,
+glasses_normal,Glasses,VC,Glasses,models\player\glasses\glasses_vc.mdl,Unrestricted (all),,FALSE,
+sunglasses,Sun Glasses,VC,Glasses,models\player\glasses\glasses_vc.mdl,Unrestricted (all),,FALSE,
+jungle_1,Jungle 1,US,Facepaint,,Unrestricted (all),,FALSE,"paint index=1; transform=""scale 2.5 2.2 translate -0.1 -0.98 rotate 0.0""; name source: inferred"
+jungle_2,Jungle 2,US,Facepaint,,Unrestricted (all),,FALSE,"paint index=2; transform=""scale 2.5 2.2 translate -0.1 -0.98 rotate 0.0""; name source: inferred"
+jungle_3,Jungle 3,US,Facepaint,,Unrestricted (all),,FALSE,"paint index=3; transform=""scale 2.5 2.2 translate -0.1 -0.98 rotate 0.0""; name source: inferred"
+coal,Coal,US,Facepaint,,Unrestricted (all),,FALSE,"paint index=4; transform=""scale 2.8 2.2 translate -0.1 -0.9 rotate 0.0""; name source: inferred"
+mud,Mud,US,Facepaint,,Unrestricted (all),,FALSE,"paint index=5; transform=""scale 3.2 2.5 translate -0.2 -1.1 rotate 0.0""; name source: inferred"
+white,White,US,Facepaint,,Unrestricted (all),,FALSE,"paint index=6; transform=""scale 2.8 2.2 translate -0.1 -0.9 rotate 0.0""; name source: inferred"
+coal,Coal,VC,Facepaint,,Unrestricted (all),,FALSE,"paint index=4; transform=""scale 2.8 2.2 translate -0.1 -0.9 rotate 0.0""; name source: inferred"
+mud,Mud,VC,Facepaint,,Unrestricted (all),,FALSE,"paint index=5; transform=""scale 3.2 2.5 translate -0.2 -1.1 rotate 0.0""; name source: inferred"
+vietnam_jacket_0,Long,US,Jacket,,Unrestricted (all),,FALSE,"No underlying config data found in either loadout file -- name only, from localization tokens. Treated as shared between US/VC since no team-specific jacket ids exist in the source data -- recommend verifying against the mod's actual files."
+vietnam_jacket_0,Long,VC,Jacket,,Unrestricted (all),,FALSE,"No underlying config data found in either loadout file -- name only, from localization tokens. Treated as shared between US/VC since no team-specific jacket ids exist in the source data -- recommend verifying against the mod's actual files."
+vietnam_jacket_1,Short,US,Jacket,,Unrestricted (all),,FALSE,"No underlying config data found in either loadout file -- name only, from localization tokens. Treated as shared between US/VC since no team-specific jacket ids exist in the source data -- recommend verifying against the mod's actual files."
+vietnam_jacket_1,Short,VC,Jacket,,Unrestricted (all),,FALSE,"No underlying config data found in either loadout file -- name only, from localization tokens. Treated as shared between US/VC since no team-specific jacket ids exist in the source data -- recommend verifying against the mod's actual files."
