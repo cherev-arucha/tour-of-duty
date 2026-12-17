@@ -26,7 +26,7 @@ jobs:
 
     steps:
       - name: Check out
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up SourcePawn compiler
         uses: rumblefrog/setup-sp@master
@@ -74,7 +74,7 @@ jobs:
           unzip -l "$OUT.zip"
 
       - name: Upload build artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: progression-smx
           path: build/addons/sourcemod/plugins/progression.smx
